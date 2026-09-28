@@ -1,0 +1,5703 @@
+{
+ "video_id": "LCEmiRjPEtQ",
+ "title": "Andrej Karpathy: Software Is Changing (Again)",
+ "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ",
+ "source": "auto-generated",
+ "cues": [
+  {
+   "start_ms": 1120,
+   "end_ms": 4000,
+   "text": "Please welcome former director of AI"
+  },
+  {
+   "start_ms": 4000,
+   "end_ms": 7170,
+   "text": "Tesla Andre Carpathy."
+  },
+  {
+   "start_ms": 7170,
+   "end_ms": 11440,
+   "text": "[Music]"
+  },
+  {
+   "start_ms": 11440,
+   "end_ms": 14440,
+   "text": "Hello."
+  },
+  {
+   "start_ms": 14770,
+   "end_ms": 17850,
+   "text": "[Music]"
+  },
+  {
+   "start_ms": 19039,
+   "end_ms": 22800,
+   "text": "Wow, a lot of people here. Hello."
+  },
+  {
+   "start_ms": 22800,
+   "end_ms": 24800,
+   "text": "Um, okay. Yeah. So I'm excited to be"
+  },
+  {
+   "start_ms": 24800,
+   "end_ms": 27199,
+   "text": "here today to talk to you about software"
+  },
+  {
+   "start_ms": 27199,
+   "end_ms": 30560,
+   "text": "in the era of AI. And I'm told that many"
+  },
+  {
+   "start_ms": 30560,
+   "end_ms": 32559,
+   "text": "of you are students like bachelors,"
+  },
+  {
+   "start_ms": 32559,
+   "end_ms": 34399,
+   "text": "masters, PhD and so on. And you're about"
+  },
+  {
+   "start_ms": 34399,
+   "end_ms": 36399,
+   "text": "to enter the industry. And I think it's"
+  },
+  {
+   "start_ms": 36399,
+   "end_ms": 37760,
+   "text": "actually like an extremely unique and"
+  },
+  {
+   "start_ms": 37760,
+   "end_ms": 38960,
+   "text": "very interesting time to enter the"
+  },
+  {
+   "start_ms": 38960,
+   "end_ms": 41360,
+   "text": "industry right now. And I think"
+  },
+  {
+   "start_ms": 41360,
+   "end_ms": 43040,
+   "text": "fundamentally the reason for that is"
+  },
+  {
+   "start_ms": 43040,
+   "end_ms": 47600,
+   "text": "that um software is changing uh again."
+  },
+  {
+   "start_ms": 47600,
+   "end_ms": 49920,
+   "text": "And I say again because I actually gave"
+  },
+  {
+   "start_ms": 49920,
+   "end_ms": 52559,
+   "text": "this talk already. Um but the problem is"
+  },
+  {
+   "start_ms": 52559,
+   "end_ms": 54079,
+   "text": "that software keeps changing. So I"
+  },
+  {
+   "start_ms": 54079,
+   "end_ms": 55199,
+   "text": "actually have a lot of material to"
+  },
+  {
+   "start_ms": 55199,
+   "end_ms": 56719,
+   "text": "create new talks and I think it's"
+  },
+  {
+   "start_ms": 56719,
+   "end_ms": 58160,
+   "text": "changing quite fundamentally. I think"
+  },
+  {
+   "start_ms": 58160,
+   "end_ms": 60320,
+   "text": "roughly speaking software has not"
+  },
+  {
+   "start_ms": 60320,
+   "end_ms": 62000,
+   "text": "changed much on such a fundamental level"
+  },
+  {
+   "start_ms": 62000,
+   "end_ms": 64559,
+   "text": "for 70 years. And then it's changed I"
+  },
+  {
+   "start_ms": 64559,
+   "end_ms": 66880,
+   "text": "think about twice quite rapidly in the"
+  },
+  {
+   "start_ms": 66880,
+   "end_ms": 68560,
+   "text": "last few years. And so there's just a"
+  },
+  {
+   "start_ms": 68560,
+   "end_ms": 69840,
+   "text": "huge amount of work to do a huge amount"
+  },
+  {
+   "start_ms": 69840,
+   "end_ms": 72320,
+   "text": "of software to write and rewrite. So"
+  },
+  {
+   "start_ms": 72320,
+   "end_ms": 74159,
+   "text": "let's take a look at maybe the realm of"
+  },
+  {
+   "start_ms": 74159,
+   "end_ms": 76080,
+   "text": "software. So if we kind of think of this"
+  },
+  {
+   "start_ms": 76080,
+   "end_ms": 77759,
+   "text": "as like the map of software this is a"
+  },
+  {
+   "start_ms": 77759,
+   "end_ms": 80000,
+   "text": "really cool tool called map of GitHub."
+  },
+  {
+   "start_ms": 80000,
+   "end_ms": 81920,
+   "text": "Um this is kind of like all the software"
+  },
+  {
+   "start_ms": 81920,
+   "end_ms": 83360,
+   "text": "that's written. Uh these are"
+  },
+  {
+   "start_ms": 83360,
+   "end_ms": 84640,
+   "text": "instructions to the computer for"
+  },
+  {
+   "start_ms": 84640,
+   "end_ms": 86400,
+   "text": "carrying out tasks in the digital space."
+  },
+  {
+   "start_ms": 86400,
+   "end_ms": 88000,
+   "text": "So if you zoom in here, these are all"
+  },
+  {
+   "start_ms": 88000,
+   "end_ms": 90080,
+   "text": "different kinds of repositories and this"
+  },
+  {
+   "start_ms": 90080,
+   "end_ms": 91680,
+   "text": "is all the code that has been written."
+  },
+  {
+   "start_ms": 91680,
+   "end_ms": 93600,
+   "text": "And a few years ago I kind of observed"
+  },
+  {
+   "start_ms": 93600,
+   "end_ms": 95840,
+   "text": "that um software was kind of changing"
+  },
+  {
+   "start_ms": 95840,
+   "end_ms": 97759,
+   "text": "and there was kind of like a new type of"
+  },
+  {
+   "start_ms": 97759,
+   "end_ms": 99680,
+   "text": "software around and I called this"
+  },
+  {
+   "start_ms": 99680,
+   "end_ms": 102320,
+   "text": "software 2.0 at the time and the idea"
+  },
+  {
+   "start_ms": 102320,
+   "end_ms": 104640,
+   "text": "here was that software 1.0 is the code"
+  },
+  {
+   "start_ms": 104640,
+   "end_ms": 106799,
+   "text": "you write for the computer. Software 2.0"
+  },
+  {
+   "start_ms": 106799,
+   "end_ms": 108799,
+   "text": "know are basically neural networks and"
+  },
+  {
+   "start_ms": 108799,
+   "end_ms": 110320,
+   "text": "in particular the weights of a neural"
+  },
+  {
+   "start_ms": 110320,
+   "end_ms": 113280,
+   "text": "network and you're not writing this code"
+  },
+  {
+   "start_ms": 113280,
+   "end_ms": 115439,
+   "text": "directly you are most you are more kind"
+  },
+  {
+   "start_ms": 115439,
+   "end_ms": 116880,
+   "text": "of like tuning the data sets and then"
+  },
+  {
+   "start_ms": 116880,
+   "end_ms": 118399,
+   "text": "you're running an optimizer to create to"
+  },
+  {
+   "start_ms": 118399,
+   "end_ms": 120880,
+   "text": "create the parameters of this neural net"
+  },
+  {
+   "start_ms": 120880,
+   "end_ms": 122560,
+   "text": "and I think like at the time neural nets"
+  },
+  {
+   "start_ms": 122560,
+   "end_ms": 123600,
+   "text": "were kind of seen as like just a"
+  },
+  {
+   "start_ms": 123600,
+   "end_ms": 124799,
+   "text": "different kind of classifier like a"
+  },
+  {
+   "start_ms": 124799,
+   "end_ms": 126240,
+   "text": "decision tree or something like that and"
+  },
+  {
+   "start_ms": 126240,
+   "end_ms": 129039,
+   "text": "so I think it was kind of like um I"
+  },
+  {
+   "start_ms": 129039,
+   "end_ms": 130239,
+   "text": "think this framing was a lot more"
+  },
+  {
+   "start_ms": 130239,
+   "end_ms": 132239,
+   "text": "appropriate and now actually what we"
+  },
+  {
+   "start_ms": 132239,
+   "end_ms": 133520,
+   "text": "have is kind of like an equivalent of"
+  },
+  {
+   "start_ms": 133520,
+   "end_ms": 135760,
+   "text": "GitHub in the realm of software 2.0 And"
+  },
+  {
+   "start_ms": 135760,
+   "end_ms": 138080,
+   "text": "I think the hugging face is basically"
+  },
+  {
+   "start_ms": 138080,
+   "end_ms": 140720,
+   "text": "equivalent of GitHub in software 2.0."
+  },
+  {
+   "start_ms": 140720,
+   "end_ms": 142400,
+   "text": "And there's also model atlas and you can"
+  },
+  {
+   "start_ms": 142400,
+   "end_ms": 144239,
+   "text": "visualize all the code written there. In"
+  },
+  {
+   "start_ms": 144239,
+   "end_ms": 145440,
+   "text": "case you're curious, by the way, the"
+  },
+  {
+   "start_ms": 145440,
+   "end_ms": 148319,
+   "text": "giant circle, the point in the middle,"
+  },
+  {
+   "start_ms": 148319,
+   "end_ms": 150879,
+   "text": "uh these are the parameters of flux, the"
+  },
+  {
+   "start_ms": 150879,
+   "end_ms": 152879,
+   "text": "image generator. And so anytime someone"
+  },
+  {
+   "start_ms": 152879,
+   "end_ms": 154959,
+   "text": "tunes a on top of a flux model, you"
+  },
+  {
+   "start_ms": 154959,
+   "end_ms": 157120,
+   "text": "basically create a git commit uh in this"
+  },
+  {
+   "start_ms": 157120,
+   "end_ms": 159120,
+   "text": "space and uh you create a different kind"
+  },
+  {
+   "start_ms": 159120,
+   "end_ms": 161599,
+   "text": "of a image generator. So basically what"
+  },
+  {
+   "start_ms": 161599,
+   "end_ms": 163599,
+   "text": "we have is software 1.0 is the computer"
+  },
+  {
+   "start_ms": 163599,
+   "end_ms": 165920,
+   "text": "code that programs a computer. Software"
+  },
+  {
+   "start_ms": 165920,
+   "end_ms": 168720,
+   "text": "2.0 are the weights which program neural"
+  },
+  {
+   "start_ms": 168720,
+   "end_ms": 170720,
+   "text": "networks. Uh and here's an example of"
+  },
+  {
+   "start_ms": 170720,
+   "end_ms": 173519,
+   "text": "Alexet image recognizer neural network."
+  },
+  {
+   "start_ms": 173519,
+   "end_ms": 175040,
+   "text": "Now so far all of the neural networks"
+  },
+  {
+   "start_ms": 175040,
+   "end_ms": 176400,
+   "text": "that we've been familiar with until"
+  },
+  {
+   "start_ms": 176400,
+   "end_ms": 178160,
+   "text": "recently where kind of like fixed"
+  },
+  {
+   "start_ms": 178160,
+   "end_ms": 181680,
+   "text": "function computers image to categories"
+  },
+  {
+   "start_ms": 181680,
+   "end_ms": 183440,
+   "text": "or something like that. And I think"
+  },
+  {
+   "start_ms": 183440,
+   "end_ms": 185200,
+   "text": "what's changed and I think is a quite"
+  },
+  {
+   "start_ms": 185200,
+   "end_ms": 186720,
+   "text": "fundamental change is that neural"
+  },
+  {
+   "start_ms": 186720,
+   "end_ms": 189599,
+   "text": "networks became programmable with large"
+  },
+  {
+   "start_ms": 189599,
+   "end_ms": 192159,
+   "text": "language models. And so I I see this as"
+  },
+  {
+   "start_ms": 192159,
+   "end_ms": 194959,
+   "text": "quite new, unique. It's a new kind of a"
+  },
+  {
+   "start_ms": 194959,
+   "end_ms": 198000,
+   "text": "computer and uh so in my mind it's uh"
+  },
+  {
+   "start_ms": 198000,
+   "end_ms": 199599,
+   "text": "worth giving it a new designation of"
+  },
+  {
+   "start_ms": 199599,
+   "end_ms": 202159,
+   "text": "software 3.0. And basically your prompts"
+  },
+  {
+   "start_ms": 202159,
+   "end_ms": 205680,
+   "text": "are now programs that program the LLM."
+  },
+  {
+   "start_ms": 205680,
+   "end_ms": 208319,
+   "text": "And uh remarkably uh these uh prompts"
+  },
+  {
+   "start_ms": 208319,
+   "end_ms": 210400,
+   "text": "are written in English. So it's kind of"
+  },
+  {
+   "start_ms": 210400,
+   "end_ms": 213599,
+   "text": "a very interesting programming language."
+  },
+  {
+   "start_ms": 213599,
+   "end_ms": 216799,
+   "text": "Um so maybe uh to summarize the"
+  },
+  {
+   "start_ms": 216799,
+   "end_ms": 217920,
+   "text": "difference if you're doing sentiment"
+  },
+  {
+   "start_ms": 217920,
+   "end_ms": 219440,
+   "text": "classification for example you can"
+  },
+  {
+   "start_ms": 219440,
+   "end_ms": 222480,
+   "text": "imagine writing some uh amount of Python"
+  },
+  {
+   "start_ms": 222480,
+   "end_ms": 224239,
+   "text": "to to basically do sentiment"
+  },
+  {
+   "start_ms": 224239,
+   "end_ms": 226000,
+   "text": "classification or you can train a neural"
+  },
+  {
+   "start_ms": 226000,
+   "end_ms": 227840,
+   "text": "net or you can prompt a large language"
+  },
+  {
+   "start_ms": 227840,
+   "end_ms": 230000,
+   "text": "model. Uh so here this is a few short"
+  },
+  {
+   "start_ms": 230000,
+   "end_ms": 231280,
+   "text": "prompt and you can imagine changing it"
+  },
+  {
+   "start_ms": 231280,
+   "end_ms": 232799,
+   "text": "and programming the computer in a"
+  },
+  {
+   "start_ms": 232799,
+   "end_ms": 234640,
+   "text": "slightly different way. So basically we"
+  },
+  {
+   "start_ms": 234640,
+   "end_ms": 237599,
+   "text": "have software 1.0 software 2.0 and I"
+  },
+  {
+   "start_ms": 237599,
+   "end_ms": 239680,
+   "text": "think we're seeing maybe you've seen a"
+  },
+  {
+   "start_ms": 239680,
+   "end_ms": 241920,
+   "text": "lot of GitHub code is not just like code"
+  },
+  {
+   "start_ms": 241920,
+   "end_ms": 243519,
+   "text": "anymore. there's a bunch of like English"
+  },
+  {
+   "start_ms": 243519,
+   "end_ms": 245439,
+   "text": "interspersed with code and so I think"
+  },
+  {
+   "start_ms": 245439,
+   "end_ms": 247360,
+   "text": "kind of there's a growing category of"
+  },
+  {
+   "start_ms": 247360,
+   "end_ms": 249200,
+   "text": "new kind of code. So not only is it a"
+  },
+  {
+   "start_ms": 249200,
+   "end_ms": 250879,
+   "text": "new programming paradigm, it's also"
+  },
+  {
+   "start_ms": 250879,
+   "end_ms": 252720,
+   "text": "remarkable to me that it's in our native"
+  },
+  {
+   "start_ms": 252720,
+   "end_ms": 254879,
+   "text": "language of English. And so when this"
+  },
+  {
+   "start_ms": 254879,
+   "end_ms": 257919,
+   "text": "blew my mind a few uh I guess years ago"
+  },
+  {
+   "start_ms": 257919,
+   "end_ms": 260880,
+   "text": "now I tweeted this and um I think it"
+  },
+  {
+   "start_ms": 260880,
+   "end_ms": 261919,
+   "text": "captured the attention of a lot of"
+  },
+  {
+   "start_ms": 261919,
+   "end_ms": 263199,
+   "text": "people and this is my currently pinned"
+  },
+  {
+   "start_ms": 263199,
+   "end_ms": 265360,
+   "text": "tweet uh is that remarkably we're now"
+  },
+  {
+   "start_ms": 265360,
+   "end_ms": 268160,
+   "text": "programming computers in English. Now,"
+  },
+  {
+   "start_ms": 268160,
+   "end_ms": 271600,
+   "text": "when I was at uh Tesla, um we were"
+  },
+  {
+   "start_ms": 271600,
+   "end_ms": 274960,
+   "text": "working on the uh autopilot and uh we"
+  },
+  {
+   "start_ms": 274960,
+   "end_ms": 277440,
+   "text": "were trying to get the car to drive and"
+  },
+  {
+   "start_ms": 277440,
+   "end_ms": 279919,
+   "text": "I sort of showed this slide at the time"
+  },
+  {
+   "start_ms": 279919,
+   "end_ms": 281680,
+   "text": "where you can imagine that the inputs to"
+  },
+  {
+   "start_ms": 281680,
+   "end_ms": 283199,
+   "text": "the car are on the bottom and they're"
+  },
+  {
+   "start_ms": 283199,
+   "end_ms": 284639,
+   "text": "going through a software stack to"
+  },
+  {
+   "start_ms": 284639,
+   "end_ms": 287040,
+   "text": "produce the steering and acceleration"
+  },
+  {
+   "start_ms": 287040,
+   "end_ms": 288560,
+   "text": "and I made the observation at the time"
+  },
+  {
+   "start_ms": 288560,
+   "end_ms": 291120,
+   "text": "that there was a ton of C++ code around"
+  },
+  {
+   "start_ms": 291120,
+   "end_ms": 292720,
+   "text": "in the autopilot which was the software"
+  },
+  {
+   "start_ms": 292720,
+   "end_ms": 294479,
+   "text": "1.0 code and then there was some neural"
+  },
+  {
+   "start_ms": 294479,
+   "end_ms": 296960,
+   "text": "nets in there doing image recognition"
+  },
+  {
+   "start_ms": 296960,
+   "end_ms": 298800,
+   "text": "and uh I kind of observed that over time"
+  },
+  {
+   "start_ms": 298800,
+   "end_ms": 300880,
+   "text": "as we made the autopilot better"
+  },
+  {
+   "start_ms": 300880,
+   "end_ms": 302720,
+   "text": "basically the neural network grew in"
+  },
+  {
+   "start_ms": 302720,
+   "end_ms": 305840,
+   "text": "capability and size and in addition to"
+  },
+  {
+   "start_ms": 305840,
+   "end_ms": 308560,
+   "text": "that all the C++ code was being deleted"
+  },
+  {
+   "start_ms": 308560,
+   "end_ms": 312080,
+   "text": "and kind of like was um and a lot of the"
+  },
+  {
+   "start_ms": 312080,
+   "end_ms": 314560,
+   "text": "kind of capabilities and functionality"
+  },
+  {
+   "start_ms": 314560,
+   "end_ms": 316479,
+   "text": "that was originally written in 1.0 was"
+  },
+  {
+   "start_ms": 316479,
+   "end_ms": 319039,
+   "text": "migrated to 2.0. So as an example, a lot"
+  },
+  {
+   "start_ms": 319039,
+   "end_ms": 320720,
+   "text": "of the stitching up of information"
+  },
+  {
+   "start_ms": 320720,
+   "end_ms": 322639,
+   "text": "across images from the different cameras"
+  },
+  {
+   "start_ms": 322639,
+   "end_ms": 324960,
+   "text": "and across time was done by a neural"
+  },
+  {
+   "start_ms": 324960,
+   "end_ms": 326479,
+   "text": "network and we were able to delete a lot"
+  },
+  {
+   "start_ms": 326479,
+   "end_ms": 329840,
+   "text": "of code and so the software 2.0 stack"
+  },
+  {
+   "start_ms": 329840,
+   "end_ms": 332560,
+   "text": "quite literally ate through the software"
+  },
+  {
+   "start_ms": 332560,
+   "end_ms": 334160,
+   "text": "stack of the autopilot. So I thought"
+  },
+  {
+   "start_ms": 334160,
+   "end_ms": 335680,
+   "text": "this was really remarkable at the time"
+  },
+  {
+   "start_ms": 335680,
+   "end_ms": 337039,
+   "text": "and I think we're seeing the same thing"
+  },
+  {
+   "start_ms": 337039,
+   "end_ms": 339360,
+   "text": "again where uh basically we have a new"
+  },
+  {
+   "start_ms": 339360,
+   "end_ms": 340800,
+   "text": "kind of software and it's eating through"
+  },
+  {
+   "start_ms": 340800,
+   "end_ms": 342479,
+   "text": "the stack. We have three completely"
+  },
+  {
+   "start_ms": 342479,
+   "end_ms": 344400,
+   "text": "different programming paradigms and I"
+  },
+  {
+   "start_ms": 344400,
+   "end_ms": 345600,
+   "text": "think if you're entering the industry"
+  },
+  {
+   "start_ms": 345600,
+   "end_ms": 347360,
+   "text": "it's a very good idea to be fluent in"
+  },
+  {
+   "start_ms": 347360,
+   "end_ms": 349360,
+   "text": "all of them because they all have slight"
+  },
+  {
+   "start_ms": 349360,
+   "end_ms": 350800,
+   "text": "pros and cons and you may want to"
+  },
+  {
+   "start_ms": 350800,
+   "end_ms": 353120,
+   "text": "program some functionality in 1.0 or 2.0"
+  },
+  {
+   "start_ms": 353120,
+   "end_ms": 354400,
+   "text": "or 3.0. Are you going to train"
+  },
+  {
+   "start_ms": 354400,
+   "end_ms": 355600,
+   "text": "neurallet? Are you going to just prompt"
+  },
+  {
+   "start_ms": 355600,
+   "end_ms": 357440,
+   "text": "an LLM? Should this be a piece of code"
+  },
+  {
+   "start_ms": 357440,
+   "end_ms": 359360,
+   "text": "that's explicit etc. So we all have to"
+  },
+  {
+   "start_ms": 359360,
+   "end_ms": 360560,
+   "text": "make these decisions and actually"
+  },
+  {
+   "start_ms": 360560,
+   "end_ms": 363520,
+   "text": "potentially uh fluidly trans transition"
+  },
+  {
+   "start_ms": 363520,
+   "end_ms": 366800,
+   "text": "between these paradigms. So what I"
+  },
+  {
+   "start_ms": 366800,
+   "end_ms": 369759,
+   "text": "wanted to get into now is first I want"
+  },
+  {
+   "start_ms": 369759,
+   "end_ms": 371759,
+   "text": "to in the first part talk about LLMs and"
+  },
+  {
+   "start_ms": 371759,
+   "end_ms": 373520,
+   "text": "how to kind of like think of this new"
+  },
+  {
+   "start_ms": 373520,
+   "end_ms": 375120,
+   "text": "paradigm and the ecosystem and what that"
+  },
+  {
+   "start_ms": 375120,
+   "end_ms": 377440,
+   "text": "looks like. Uh like what are what is"
+  },
+  {
+   "start_ms": 377440,
+   "end_ms": 378720,
+   "text": "this new computer? What does it look"
+  },
+  {
+   "start_ms": 378720,
+   "end_ms": 380240,
+   "text": "like and what does the ecosystem look"
+  },
+  {
+   "start_ms": 380240,
+   "end_ms": 383759,
+   "text": "like? Um I was struck by this quote from"
+  },
+  {
+   "start_ms": 383759,
+   "end_ms": 385759,
+   "text": "Anduring actually uh many years ago now"
+  },
+  {
+   "start_ms": 385759,
+   "end_ms": 387520,
+   "text": "I think and I think Andrew is going to"
+  },
+  {
+   "start_ms": 387520,
+   "end_ms": 389440,
+   "text": "be speaking right after me. Uh but he"
+  },
+  {
+   "start_ms": 389440,
+   "end_ms": 390639,
+   "text": "said at the time AI is the new"
+  },
+  {
+   "start_ms": 390639,
+   "end_ms": 393360,
+   "text": "electricity and I do think that it um"
+  },
+  {
+   "start_ms": 393360,
+   "end_ms": 394639,
+   "text": "kind of captures something very"
+  },
+  {
+   "start_ms": 394639,
+   "end_ms": 396720,
+   "text": "interesting in that LLMs certainly feel"
+  },
+  {
+   "start_ms": 396720,
+   "end_ms": 398960,
+   "text": "like they have properties of utilities"
+  },
+  {
+   "start_ms": 398960,
+   "end_ms": 401600,
+   "text": "right now. So"
+  },
+  {
+   "start_ms": 401600,
+   "end_ms": 404240,
+   "text": "um LLM labs like OpenAI, Gemini,"
+  },
+  {
+   "start_ms": 404240,
+   "end_ms": 407120,
+   "text": "Enthropic etc. They spend capex to train"
+  },
+  {
+   "start_ms": 407120,
+   "end_ms": 408880,
+   "text": "the LLMs and this is kind of equivalent"
+  },
+  {
+   "start_ms": 408880,
+   "end_ms": 411120,
+   "text": "to building out a grid and then there's"
+  },
+  {
+   "start_ms": 411120,
+   "end_ms": 413039,
+   "text": "opex to serve that intelligence over"
+  },
+  {
+   "start_ms": 413039,
+   "end_ms": 416400,
+   "text": "APIs to all of us and this is done"
+  },
+  {
+   "start_ms": 416400,
+   "end_ms": 418639,
+   "text": "through metered access where we pay per"
+  },
+  {
+   "start_ms": 418639,
+   "end_ms": 420400,
+   "text": "million tokens or something like that"
+  },
+  {
+   "start_ms": 420400,
+   "end_ms": 421919,
+   "text": "and we have a lot of demands that are"
+  },
+  {
+   "start_ms": 421919,
+   "end_ms": 423919,
+   "text": "very utility- like demands out of this"
+  },
+  {
+   "start_ms": 423919,
+   "end_ms": 426240,
+   "text": "API we demand low latency high uptime"
+  },
+  {
+   "start_ms": 426240,
+   "end_ms": 428960,
+   "text": "consistent quality etc. In electricity,"
+  },
+  {
+   "start_ms": 428960,
+   "end_ms": 430800,
+   "text": "you would have a transfer switch. So you"
+  },
+  {
+   "start_ms": 430800,
+   "end_ms": 432400,
+   "text": "can transfer your electricity source"
+  },
+  {
+   "start_ms": 432400,
+   "end_ms": 434400,
+   "text": "from like grid and solar or battery or"
+  },
+  {
+   "start_ms": 434400,
+   "end_ms": 436800,
+   "text": "generator. In LLM, we have maybe open"
+  },
+  {
+   "start_ms": 436800,
+   "end_ms": 438560,
+   "text": "router and easily switch between the"
+  },
+  {
+   "start_ms": 438560,
+   "end_ms": 440639,
+   "text": "different types of LLMs that exist."
+  },
+  {
+   "start_ms": 440639,
+   "end_ms": 443039,
+   "text": "Because the LLM are software, they don't"
+  },
+  {
+   "start_ms": 443039,
+   "end_ms": 445039,
+   "text": "compete for physical space. So it's okay"
+  },
+  {
+   "start_ms": 445039,
+   "end_ms": 446720,
+   "text": "to have basically like six electricity"
+  },
+  {
+   "start_ms": 446720,
+   "end_ms": 448160,
+   "text": "providers and you can switch between"
+  },
+  {
+   "start_ms": 448160,
+   "end_ms": 449840,
+   "text": "them, right? Because they don't compete"
+  },
+  {
+   "start_ms": 449840,
+   "end_ms": 451919,
+   "text": "in such a direct way. And I think what's"
+  },
+  {
+   "start_ms": 451919,
+   "end_ms": 453680,
+   "text": "also a little fascinating and we saw"
+  },
+  {
+   "start_ms": 453680,
+   "end_ms": 456479,
+   "text": "this in the last few days actually a lot"
+  },
+  {
+   "start_ms": 456479,
+   "end_ms": 458800,
+   "text": "of the LLMs went down and people were"
+  },
+  {
+   "start_ms": 458800,
+   "end_ms": 461120,
+   "text": "kind of like stuck and unable to work."
+  },
+  {
+   "start_ms": 461120,
+   "end_ms": 462479,
+   "text": "And uh I think it's kind of fascinating"
+  },
+  {
+   "start_ms": 462479,
+   "end_ms": 463759,
+   "text": "to me that when the state-of-the-art"
+  },
+  {
+   "start_ms": 463759,
+   "end_ms": 465759,
+   "text": "LLMs go down, it's actually kind of like"
+  },
+  {
+   "start_ms": 465759,
+   "end_ms": 467759,
+   "text": "an intelligence brownout in the world."
+  },
+  {
+   "start_ms": 467759,
+   "end_ms": 469360,
+   "text": "It's kind of like when the voltage is"
+  },
+  {
+   "start_ms": 469360,
+   "end_ms": 472080,
+   "text": "unreliable in the grid and uh the planet"
+  },
+  {
+   "start_ms": 472080,
+   "end_ms": 475120,
+   "text": "just gets dumber the more reliance we"
+  },
+  {
+   "start_ms": 475120,
+   "end_ms": 476720,
+   "text": "have on these models, which already is"
+  },
+  {
+   "start_ms": 476720,
+   "end_ms": 478400,
+   "text": "like really dramatic and I think will"
+  },
+  {
+   "start_ms": 478400,
+   "end_ms": 480800,
+   "text": "continue to grow. But LLM's don't only"
+  },
+  {
+   "start_ms": 480800,
+   "end_ms": 482240,
+   "text": "have properties of utilities. I think"
+  },
+  {
+   "start_ms": 482240,
+   "end_ms": 483520,
+   "text": "it's also fair to say that they have"
+  },
+  {
+   "start_ms": 483520,
+   "end_ms": 486479,
+   "text": "some properties of fabs. And the reason"
+  },
+  {
+   "start_ms": 486479,
+   "end_ms": 489520,
+   "text": "for this is that the capex required for"
+  },
+  {
+   "start_ms": 489520,
+   "end_ms": 492240,
+   "text": "building LLM is actually quite large. Uh"
+  },
+  {
+   "start_ms": 492240,
+   "end_ms": 494319,
+   "text": "it's not just like building some uh"
+  },
+  {
+   "start_ms": 494319,
+   "end_ms": 495919,
+   "text": "power station or something like that,"
+  },
+  {
+   "start_ms": 495919,
+   "end_ms": 497599,
+   "text": "right? You're investing a huge amount of"
+  },
+  {
+   "start_ms": 497599,
+   "end_ms": 500000,
+   "text": "money and I think the tech tree and uh"
+  },
+  {
+   "start_ms": 500000,
+   "end_ms": 502479,
+   "text": "for the technology is growing quite"
+  },
+  {
+   "start_ms": 502479,
+   "end_ms": 504400,
+   "text": "rapidly. So we're in a world where we"
+  },
+  {
+   "start_ms": 504400,
+   "end_ms": 506960,
+   "text": "have sort of deep tech trees, research"
+  },
+  {
+   "start_ms": 506960,
+   "end_ms": 508960,
+   "text": "and development secrets that are"
+  },
+  {
+   "start_ms": 508960,
+   "end_ms": 512399,
+   "text": "centralizing inside the LLM labs. Um and"
+  },
+  {
+   "start_ms": 512399,
+   "end_ms": 514240,
+   "text": "but I think the analogy muddies a little"
+  },
+  {
+   "start_ms": 514240,
+   "end_ms": 516240,
+   "text": "bit also because as I mentioned this is"
+  },
+  {
+   "start_ms": 516240,
+   "end_ms": 518159,
+   "text": "software and software is a bit less"
+  },
+  {
+   "start_ms": 518159,
+   "end_ms": 520959,
+   "text": "defensible because it is so malleable."
+  },
+  {
+   "start_ms": 520959,
+   "end_ms": 523039,
+   "text": "And so um I think it's just an"
+  },
+  {
+   "start_ms": 523039,
+   "end_ms": 524320,
+   "text": "interesting kind of thing to think about"
+  },
+  {
+   "start_ms": 524320,
+   "end_ms": 526640,
+   "text": "potentially. There's many analogy"
+  },
+  {
+   "start_ms": 526640,
+   "end_ms": 528160,
+   "text": "analogies you can make like a 4"
+  },
+  {
+   "start_ms": 528160,
+   "end_ms": 529600,
+   "text": "nanometer process node maybe is"
+  },
+  {
+   "start_ms": 529600,
+   "end_ms": 531040,
+   "text": "something like a cluster with certain"
+  },
+  {
+   "start_ms": 531040,
+   "end_ms": 533040,
+   "text": "max flops. You can think about when"
+  },
+  {
+   "start_ms": 533040,
+   "end_ms": 534800,
+   "text": "you're use when you're using Nvidia GPUs"
+  },
+  {
+   "start_ms": 534800,
+   "end_ms": 536080,
+   "text": "and you're only doing the software and"
+  },
+  {
+   "start_ms": 536080,
+   "end_ms": 537120,
+   "text": "you're not doing the hardware. That's"
+  },
+  {
+   "start_ms": 537120,
+   "end_ms": 539120,
+   "text": "kind of like the fabless model. But if"
+  },
+  {
+   "start_ms": 539120,
+   "end_ms": 540320,
+   "text": "you're actually also building your own"
+  },
+  {
+   "start_ms": 540320,
+   "end_ms": 542000,
+   "text": "hardware and you're training on TPUs if"
+  },
+  {
+   "start_ms": 542000,
+   "end_ms": 543279,
+   "text": "you're Google, that's kind of like the"
+  },
+  {
+   "start_ms": 543279,
+   "end_ms": 545200,
+   "text": "Intel model where you own your fab. So I"
+  },
+  {
+   "start_ms": 545200,
+   "end_ms": 546399,
+   "text": "think there's some analogies here that"
+  },
+  {
+   "start_ms": 546399,
+   "end_ms": 548240,
+   "text": "make sense. But actually I think the"
+  },
+  {
+   "start_ms": 548240,
+   "end_ms": 549760,
+   "text": "analogy that makes the most sense"
+  },
+  {
+   "start_ms": 549760,
+   "end_ms": 552480,
+   "text": "perhaps is that in my mind LLM have very"
+  },
+  {
+   "start_ms": 552480,
+   "end_ms": 555279,
+   "text": "strong kind of analogies to operating"
+  },
+  {
+   "start_ms": 555279,
+   "end_ms": 557760,
+   "text": "systems. Uh in that this is not just"
+  },
+  {
+   "start_ms": 557760,
+   "end_ms": 559519,
+   "text": "electricity or water. It's not something"
+  },
+  {
+   "start_ms": 559519,
+   "end_ms": 560959,
+   "text": "that comes out of the tap as a"
+  },
+  {
+   "start_ms": 560959,
+   "end_ms": 562959,
+   "text": "commodity. uh this is these are now"
+  },
+  {
+   "start_ms": 562959,
+   "end_ms": 565920,
+   "text": "increasingly complex software ecosystems"
+  },
+  {
+   "start_ms": 565920,
+   "end_ms": 568720,
+   "text": "right so uh they're not just like simple"
+  },
+  {
+   "start_ms": 568720,
+   "end_ms": 570880,
+   "text": "commodities like electricity and it's"
+  },
+  {
+   "start_ms": 570880,
+   "end_ms": 572000,
+   "text": "kind of interesting to me that the"
+  },
+  {
+   "start_ms": 572000,
+   "end_ms": 573920,
+   "text": "ecosystem is shaping in a very similar"
+  },
+  {
+   "start_ms": 573920,
+   "end_ms": 576160,
+   "text": "kind of way where you have a few closed"
+  },
+  {
+   "start_ms": 576160,
+   "end_ms": 578560,
+   "text": "source providers like Windows or Mac OS"
+  },
+  {
+   "start_ms": 578560,
+   "end_ms": 579839,
+   "text": "and then you have an open source"
+  },
+  {
+   "start_ms": 579839,
+   "end_ms": 582720,
+   "text": "alternative like Linux and I think for u"
+  },
+  {
+   "start_ms": 582720,
+   "end_ms": 585519,
+   "text": "neural for LLMs as well we have a kind"
+  },
+  {
+   "start_ms": 585519,
+   "end_ms": 587519,
+   "text": "of a few competing closed source"
+  },
+  {
+   "start_ms": 587519,
+   "end_ms": 589200,
+   "text": "providers and then maybe the llama"
+  },
+  {
+   "start_ms": 589200,
+   "end_ms": 591440,
+   "text": "ecosystem is currently like maybe a"
+  },
+  {
+   "start_ms": 591440,
+   "end_ms": 593120,
+   "text": "close approximation to something that"
+  },
+  {
+   "start_ms": 593120,
+   "end_ms": 595120,
+   "text": "may grow into something like Linux."
+  },
+  {
+   "start_ms": 595120,
+   "end_ms": 596480,
+   "text": "Again, I think it's still very early"
+  },
+  {
+   "start_ms": 596480,
+   "end_ms": 598160,
+   "text": "because these are just simple LLMs, but"
+  },
+  {
+   "start_ms": 598160,
+   "end_ms": 599600,
+   "text": "we're starting to see that these are"
+  },
+  {
+   "start_ms": 599600,
+   "end_ms": 601120,
+   "text": "going to get a lot more complicated."
+  },
+  {
+   "start_ms": 601120,
+   "end_ms": 602800,
+   "text": "It's not just about the LLM itself. It's"
+  },
+  {
+   "start_ms": 602800,
+   "end_ms": 603920,
+   "text": "about all the tool use and the"
+  },
+  {
+   "start_ms": 603920,
+   "end_ms": 605519,
+   "text": "multiodalities and how all of that"
+  },
+  {
+   "start_ms": 605519,
+   "end_ms": 607279,
+   "text": "works. And so when I sort of had this"
+  },
+  {
+   "start_ms": 607279,
+   "end_ms": 609360,
+   "text": "realization a while back, I tried to"
+  },
+  {
+   "start_ms": 609360,
+   "end_ms": 611200,
+   "text": "sketch it out and it kind of seemed to"
+  },
+  {
+   "start_ms": 611200,
+   "end_ms": 612800,
+   "text": "me like LLMs are kind of like a new"
+  },
+  {
+   "start_ms": 612800,
+   "end_ms": 615839,
+   "text": "operating system, right? So the LLM is a"
+  },
+  {
+   "start_ms": 615839,
+   "end_ms": 617600,
+   "text": "new kind of a computer. It's sitting"
+  },
+  {
+   "start_ms": 617600,
+   "end_ms": 619760,
+   "text": "it's kind of like the CPU equivalent. uh"
+  },
+  {
+   "start_ms": 619760,
+   "end_ms": 621519,
+   "text": "the context windows are kind of like the"
+  },
+  {
+   "start_ms": 621519,
+   "end_ms": 624399,
+   "text": "memory and then the LLM is orchestrating"
+  },
+  {
+   "start_ms": 624399,
+   "end_ms": 626640,
+   "text": "memory and compute uh for problem"
+  },
+  {
+   "start_ms": 626640,
+   "end_ms": 629839,
+   "text": "solving um using all of these uh"
+  },
+  {
+   "start_ms": 629839,
+   "end_ms": 632640,
+   "text": "capabilities here and so definitely if"
+  },
+  {
+   "start_ms": 632640,
+   "end_ms": 634320,
+   "text": "you look at it looks very much like"
+  },
+  {
+   "start_ms": 634320,
+   "end_ms": 636480,
+   "text": "operating system from that perspective."
+  },
+  {
+   "start_ms": 636480,
+   "end_ms": 638880,
+   "text": "Um, a few more analogies. For example,"
+  },
+  {
+   "start_ms": 638880,
+   "end_ms": 641200,
+   "text": "if you want to download an app, say I go"
+  },
+  {
+   "start_ms": 641200,
+   "end_ms": 643680,
+   "text": "to VS Code and I go to download, you can"
+  },
+  {
+   "start_ms": 643680,
+   "end_ms": 646240,
+   "text": "download VS Code and you can run it on"
+  },
+  {
+   "start_ms": 646240,
+   "end_ms": 650160,
+   "text": "Windows, Linux or or Mac in the same way"
+  },
+  {
+   "start_ms": 650160,
+   "end_ms": 653120,
+   "text": "as you can take an LLM app like cursor"
+  },
+  {
+   "start_ms": 653120,
+   "end_ms": 655519,
+   "text": "and you can run it on GPT or cloud or"
+  },
+  {
+   "start_ms": 655519,
+   "end_ms": 657440,
+   "text": "Gemini series, right? It's just a drop"
+  },
+  {
+   "start_ms": 657440,
+   "end_ms": 659040,
+   "text": "down. So, it's kind of like similar in"
+  },
+  {
+   "start_ms": 659040,
+   "end_ms": 660720,
+   "text": "that way as well."
+  },
+  {
+   "start_ms": 660720,
+   "end_ms": 662399,
+   "text": "uh more analogies that I think strike me"
+  },
+  {
+   "start_ms": 662399,
+   "end_ms": 664320,
+   "text": "is that we're kind of like in this"
+  },
+  {
+   "start_ms": 664320,
+   "end_ms": 665920,
+   "text": "1960sish"
+  },
+  {
+   "start_ms": 665920,
+   "end_ms": 669040,
+   "text": "era where LLM compute is still very"
+  },
+  {
+   "start_ms": 669040,
+   "end_ms": 670720,
+   "text": "expensive for this new kind of a"
+  },
+  {
+   "start_ms": 670720,
+   "end_ms": 673440,
+   "text": "computer and that forces the LLMs to be"
+  },
+  {
+   "start_ms": 673440,
+   "end_ms": 675839,
+   "text": "centralized in the cloud and we're all"
+  },
+  {
+   "start_ms": 675839,
+   "end_ms": 678399,
+   "text": "just uh sort of thing clients that"
+  },
+  {
+   "start_ms": 678399,
+   "end_ms": 680320,
+   "text": "interact with it over the network and"
+  },
+  {
+   "start_ms": 680320,
+   "end_ms": 682079,
+   "text": "none of us have full utilization of"
+  },
+  {
+   "start_ms": 682079,
+   "end_ms": 684160,
+   "text": "these computers and therefore it makes"
+  },
+  {
+   "start_ms": 684160,
+   "end_ms": 686399,
+   "text": "sense to use time sharing where we're"
+  },
+  {
+   "start_ms": 686399,
+   "end_ms": 688320,
+   "text": "all just you know a dimension of the"
+  },
+  {
+   "start_ms": 688320,
+   "end_ms": 690000,
+   "text": "batch when they're running the computer"
+  },
+  {
+   "start_ms": 690000,
+   "end_ms": 692000,
+   "text": "in the cloud. And this is very much what"
+  },
+  {
+   "start_ms": 692000,
+   "end_ms": 693440,
+   "text": "computers used to look like at during"
+  },
+  {
+   "start_ms": 693440,
+   "end_ms": 695040,
+   "text": "this time. The operating systems were in"
+  },
+  {
+   "start_ms": 695040,
+   "end_ms": 696160,
+   "text": "the cloud. Everything was streamed"
+  },
+  {
+   "start_ms": 696160,
+   "end_ms": 699600,
+   "text": "around and there was batching. And so"
+  },
+  {
+   "start_ms": 699600,
+   "end_ms": 701519,
+   "text": "the p the personal computing revolution"
+  },
+  {
+   "start_ms": 701519,
+   "end_ms": 702959,
+   "text": "hasn't happened yet because it's just"
+  },
+  {
+   "start_ms": 702959,
+   "end_ms": 704560,
+   "text": "not economical. It doesn't make sense."
+  },
+  {
+   "start_ms": 704560,
+   "end_ms": 706720,
+   "text": "But I think some people are trying. And"
+  },
+  {
+   "start_ms": 706720,
+   "end_ms": 708399,
+   "text": "it turns out that Mac minis, for"
+  },
+  {
+   "start_ms": 708399,
+   "end_ms": 710399,
+   "text": "example, are a very good fit for some of"
+  },
+  {
+   "start_ms": 710399,
+   "end_ms": 712320,
+   "text": "the LLMs because it's all if you're"
+  },
+  {
+   "start_ms": 712320,
+   "end_ms": 713839,
+   "text": "doing batch one inference, this is all"
+  },
+  {
+   "start_ms": 713839,
+   "end_ms": 715360,
+   "text": "super memory bound. So this actually"
+  },
+  {
+   "start_ms": 715360,
+   "end_ms": 716880,
+   "text": "works."
+  },
+  {
+   "start_ms": 716880,
+   "end_ms": 718720,
+   "text": "And uh I think these are some early"
+  },
+  {
+   "start_ms": 718720,
+   "end_ms": 720399,
+   "text": "indications maybe of personal computing."
+  },
+  {
+   "start_ms": 720399,
+   "end_ms": 722079,
+   "text": "Uh but this hasn't really happened yet."
+  },
+  {
+   "start_ms": 722079,
+   "end_ms": 723519,
+   "text": "It's not clear what this looks like."
+  },
+  {
+   "start_ms": 723519,
+   "end_ms": 725200,
+   "text": "Maybe some of you get to invent what"
+  },
+  {
+   "start_ms": 725200,
+   "end_ms": 728079,
+   "text": "what this is or how it works or uh what"
+  },
+  {
+   "start_ms": 728079,
+   "end_ms": 730320,
+   "text": "this should what this should be. Maybe"
+  },
+  {
+   "start_ms": 730320,
+   "end_ms": 732160,
+   "text": "one more analogy that I'll mention is"
+  },
+  {
+   "start_ms": 732160,
+   "end_ms": 734560,
+   "text": "whenever I talk to Chach or some LLM"
+  },
+  {
+   "start_ms": 734560,
+   "end_ms": 736480,
+   "text": "directly in text, I feel like I'm"
+  },
+  {
+   "start_ms": 736480,
+   "end_ms": 738399,
+   "text": "talking to an operating system through"
+  },
+  {
+   "start_ms": 738399,
+   "end_ms": 741040,
+   "text": "the terminal. Like it's just it's it's"
+  },
+  {
+   "start_ms": 741040,
+   "end_ms": 742639,
+   "text": "text. It's direct access to the"
+  },
+  {
+   "start_ms": 742639,
+   "end_ms": 744720,
+   "text": "operating system. And I think a guey"
+  },
+  {
+   "start_ms": 744720,
+   "end_ms": 746720,
+   "text": "hasn't yet really been invented in like"
+  },
+  {
+   "start_ms": 746720,
+   "end_ms": 749680,
+   "text": "a general way like should chatt have a"
+  },
+  {
+   "start_ms": 749680,
+   "end_ms": 751440,
+   "text": "guey like different than just a tech"
+  },
+  {
+   "start_ms": 751440,
+   "end_ms": 753440,
+   "text": "bubbles. Uh certainly some of the apps"
+  },
+  {
+   "start_ms": 753440,
+   "end_ms": 755360,
+   "text": "that we're going to go into in a bit"
+  },
+  {
+   "start_ms": 755360,
+   "end_ms": 758480,
+   "text": "have guey but there's no like guey"
+  },
+  {
+   "start_ms": 758480,
+   "end_ms": 760240,
+   "text": "across all the tasks if that makes"
+  },
+  {
+   "start_ms": 760240,
+   "end_ms": 763440,
+   "text": "sense. Um there are some ways in which"
+  },
+  {
+   "start_ms": 763440,
+   "end_ms": 765519,
+   "text": "LLMs are different from kind of"
+  },
+  {
+   "start_ms": 765519,
+   "end_ms": 767440,
+   "text": "operating systems in some fairly unique"
+  },
+  {
+   "start_ms": 767440,
+   "end_ms": 769839,
+   "text": "way and from early computing. And I"
+  },
+  {
+   "start_ms": 769839,
+   "end_ms": 772880,
+   "text": "wrote about uh this one particular"
+  },
+  {
+   "start_ms": 772880,
+   "end_ms": 774240,
+   "text": "property that strikes me as very"
+  },
+  {
+   "start_ms": 774240,
+   "end_ms": 777120,
+   "text": "different uh this time around. It's that"
+  },
+  {
+   "start_ms": 777120,
+   "end_ms": 779839,
+   "text": "LLMs like flip they flip the direction"
+  },
+  {
+   "start_ms": 779839,
+   "end_ms": 782000,
+   "text": "of technology diffusion uh that is"
+  },
+  {
+   "start_ms": 782000,
+   "end_ms": 785360,
+   "text": "usually uh present in technology. So for"
+  },
+  {
+   "start_ms": 785360,
+   "end_ms": 787040,
+   "text": "example with electricity, cryptography,"
+  },
+  {
+   "start_ms": 787040,
+   "end_ms": 789120,
+   "text": "computing, flight, internet, GPS, lots"
+  },
+  {
+   "start_ms": 789120,
+   "end_ms": 790639,
+   "text": "of new transformative technologies that"
+  },
+  {
+   "start_ms": 790639,
+   "end_ms": 792320,
+   "text": "have not been around. Typically it is"
+  },
+  {
+   "start_ms": 792320,
+   "end_ms": 794320,
+   "text": "the government and corporations that are"
+  },
+  {
+   "start_ms": 794320,
+   "end_ms": 796720,
+   "text": "the first users because it's new and"
+  },
+  {
+   "start_ms": 796720,
+   "end_ms": 798720,
+   "text": "expensive etc. and it only later"
+  },
+  {
+   "start_ms": 798720,
+   "end_ms": 800720,
+   "text": "diffuses to consumer. Uh, but I feel"
+  },
+  {
+   "start_ms": 800720,
+   "end_ms": 802079,
+   "text": "like LLMs are kind of like flipped"
+  },
+  {
+   "start_ms": 802079,
+   "end_ms": 804000,
+   "text": "around. So maybe with early computers,"
+  },
+  {
+   "start_ms": 804000,
+   "end_ms": 806000,
+   "text": "it was all about ballistics and military"
+  },
+  {
+   "start_ms": 806000,
+   "end_ms": 809040,
+   "text": "use, but with LLMs, it's all about how"
+  },
+  {
+   "start_ms": 809040,
+   "end_ms": 810320,
+   "text": "do you boil an egg or something like"
+  },
+  {
+   "start_ms": 810320,
+   "end_ms": 812000,
+   "text": "that. This is certainly like a lot of my"
+  },
+  {
+   "start_ms": 812000,
+   "end_ms": 813600,
+   "text": "use. And so it's really fascinating to"
+  },
+  {
+   "start_ms": 813600,
+   "end_ms": 815600,
+   "text": "me that we have a new magical computer"
+  },
+  {
+   "start_ms": 815600,
+   "end_ms": 817360,
+   "text": "and it's like helping me boil an egg."
+  },
+  {
+   "start_ms": 817360,
+   "end_ms": 818880,
+   "text": "It's not helping the government do"
+  },
+  {
+   "start_ms": 818880,
+   "end_ms": 820720,
+   "text": "something really crazy like some"
+  },
+  {
+   "start_ms": 820720,
+   "end_ms": 822160,
+   "text": "military ballistics or some special"
+  },
+  {
+   "start_ms": 822160,
+   "end_ms": 823839,
+   "text": "technology. Indeed, corporations are"
+  },
+  {
+   "start_ms": 823839,
+   "end_ms": 825120,
+   "text": "governments are lagging behind the"
+  },
+  {
+   "start_ms": 825120,
+   "end_ms": 827200,
+   "text": "adoption of all of us, of all of these"
+  },
+  {
+   "start_ms": 827200,
+   "end_ms": 828959,
+   "text": "technologies. So, it's just backwards"
+  },
+  {
+   "start_ms": 828959,
+   "end_ms": 830480,
+   "text": "and I think it informs maybe some of the"
+  },
+  {
+   "start_ms": 830480,
+   "end_ms": 832399,
+   "text": "uses of how we want to use this"
+  },
+  {
+   "start_ms": 832399,
+   "end_ms": 833600,
+   "text": "technology or like where are some of the"
+  },
+  {
+   "start_ms": 833600,
+   "end_ms": 836079,
+   "text": "first apps and so on."
+  },
+  {
+   "start_ms": 836079,
+   "end_ms": 841040,
+   "text": "So, in summary so far, LLM labs LLMs. I"
+  },
+  {
+   "start_ms": 841040,
+   "end_ms": 843680,
+   "text": "think it's accurate language to use, but"
+  },
+  {
+   "start_ms": 843680,
+   "end_ms": 846480,
+   "text": "LLMs are complicated operating systems."
+  },
+  {
+   "start_ms": 846480,
+   "end_ms": 848560,
+   "text": "They're circa 1960s in computing and"
+  },
+  {
+   "start_ms": 848560,
+   "end_ms": 850240,
+   "text": "we're redoing computing all over again."
+  },
+  {
+   "start_ms": 850240,
+   "end_ms": 851839,
+   "text": "and they're currently available via time"
+  },
+  {
+   "start_ms": 851839,
+   "end_ms": 853839,
+   "text": "sharing and distributed like a utility."
+  },
+  {
+   "start_ms": 853839,
+   "end_ms": 856000,
+   "text": "What is new and unprecedented is that"
+  },
+  {
+   "start_ms": 856000,
+   "end_ms": 857360,
+   "text": "they're not in the hands of a few"
+  },
+  {
+   "start_ms": 857360,
+   "end_ms": 858880,
+   "text": "governments and corporations. They're in"
+  },
+  {
+   "start_ms": 858880,
+   "end_ms": 860240,
+   "text": "the hands of all of us because we all"
+  },
+  {
+   "start_ms": 860240,
+   "end_ms": 861600,
+   "text": "have a computer and it's all just"
+  },
+  {
+   "start_ms": 861600,
+   "end_ms": 864320,
+   "text": "software and Chaship was beamed down to"
+  },
+  {
+   "start_ms": 864320,
+   "end_ms": 866639,
+   "text": "our computers like billions of people"
+  },
+  {
+   "start_ms": 866639,
+   "end_ms": 868320,
+   "text": "like instantly and overnight and this is"
+  },
+  {
+   "start_ms": 868320,
+   "end_ms": 870880,
+   "text": "insane. Uh and it's kind of insane to me"
+  },
+  {
+   "start_ms": 870880,
+   "end_ms": 873279,
+   "text": "that this is the case and now it is our"
+  },
+  {
+   "start_ms": 873279,
+   "end_ms": 874959,
+   "text": "time to enter the industry and program"
+  },
+  {
+   "start_ms": 874959,
+   "end_ms": 877279,
+   "text": "these computers. This is crazy. So I"
+  },
+  {
+   "start_ms": 877279,
+   "end_ms": 879680,
+   "text": "think this is quite remarkable. Before"
+  },
+  {
+   "start_ms": 879680,
+   "end_ms": 882079,
+   "text": "we program LLMs, we have to kind of like"
+  },
+  {
+   "start_ms": 882079,
+   "end_ms": 883519,
+   "text": "spend some time to think about what"
+  },
+  {
+   "start_ms": 883519,
+   "end_ms": 885839,
+   "text": "these things are. And I especially like"
+  },
+  {
+   "start_ms": 885839,
+   "end_ms": 888320,
+   "text": "to kind of talk about their psychology."
+  },
+  {
+   "start_ms": 888320,
+   "end_ms": 890480,
+   "text": "So the way I like to think about LLMs is"
+  },
+  {
+   "start_ms": 890480,
+   "end_ms": 891519,
+   "text": "that they're kind of like people"
+  },
+  {
+   "start_ms": 891519,
+   "end_ms": 894079,
+   "text": "spirits. Um they are stoastic"
+  },
+  {
+   "start_ms": 894079,
+   "end_ms": 896399,
+   "text": "simulations of people. Um and the"
+  },
+  {
+   "start_ms": 896399,
+   "end_ms": 898000,
+   "text": "simulator in this case happens to be an"
+  },
+  {
+   "start_ms": 898000,
+   "end_ms": 899839,
+   "text": "auto reggressive transformer. So"
+  },
+  {
+   "start_ms": 899839,
+   "end_ms": 902720,
+   "text": "transformer is a neural net. Uh it's and"
+  },
+  {
+   "start_ms": 902720,
+   "end_ms": 904800,
+   "text": "it just kind of like is goes on the"
+  },
+  {
+   "start_ms": 904800,
+   "end_ms": 906480,
+   "text": "level of tokens. It goes chunk chunk"
+  },
+  {
+   "start_ms": 906480,
+   "end_ms": 908320,
+   "text": "chunk chunk chunk. And there's an almost"
+  },
+  {
+   "start_ms": 908320,
+   "end_ms": 910160,
+   "text": "equal amount of compute for every single"
+  },
+  {
+   "start_ms": 910160,
+   "end_ms": 914720,
+   "text": "chunk. Um and um this simulator of"
+  },
+  {
+   "start_ms": 914720,
+   "end_ms": 916959,
+   "text": "course is is just is basically there's"
+  },
+  {
+   "start_ms": 916959,
+   "end_ms": 919040,
+   "text": "some weights involved and we fit it to"
+  },
+  {
+   "start_ms": 919040,
+   "end_ms": 920480,
+   "text": "all of text that we have on the internet"
+  },
+  {
+   "start_ms": 920480,
+   "end_ms": 922160,
+   "text": "and so on. And you end up with this kind"
+  },
+  {
+   "start_ms": 922160,
+   "end_ms": 924240,
+   "text": "of a simulator and because it is trained"
+  },
+  {
+   "start_ms": 924240,
+   "end_ms": 926240,
+   "text": "on humans, it's got this emergent"
+  },
+  {
+   "start_ms": 926240,
+   "end_ms": 928399,
+   "text": "psychology that is humanlike. So the"
+  },
+  {
+   "start_ms": 928399,
+   "end_ms": 930639,
+   "text": "first thing you'll notice is of course"
+  },
+  {
+   "start_ms": 930639,
+   "end_ms": 932560,
+   "text": "uh LLM have encyclopedic knowledge and"
+  },
+  {
+   "start_ms": 932560,
+   "end_ms": 934639,
+   "text": "memory. uh and they can remember lots of"
+  },
+  {
+   "start_ms": 934639,
+   "end_ms": 936079,
+   "text": "things, a lot more than any single"
+  },
+  {
+   "start_ms": 936079,
+   "end_ms": 937600,
+   "text": "individual human can because they read"
+  },
+  {
+   "start_ms": 937600,
+   "end_ms": 939839,
+   "text": "so many things. It's it actually kind of"
+  },
+  {
+   "start_ms": 939839,
+   "end_ms": 941680,
+   "text": "reminds me of this movie Rainman, which"
+  },
+  {
+   "start_ms": 941680,
+   "end_ms": 943040,
+   "text": "I actually really recommend people"
+  },
+  {
+   "start_ms": 943040,
+   "end_ms": 944480,
+   "text": "watch. It's an amazing movie. I love"
+  },
+  {
+   "start_ms": 944480,
+   "end_ms": 946720,
+   "text": "this movie. Um and Dustin Hoffman here"
+  },
+  {
+   "start_ms": 946720,
+   "end_ms": 949199,
+   "text": "is an autistic savant who has almost"
+  },
+  {
+   "start_ms": 949199,
+   "end_ms": 951600,
+   "text": "perfect memory. So, he can read a he can"
+  },
+  {
+   "start_ms": 951600,
+   "end_ms": 953279,
+   "text": "read like a phone book and remember all"
+  },
+  {
+   "start_ms": 953279,
+   "end_ms": 955360,
+   "text": "of the names and phone numbers. And I"
+  },
+  {
+   "start_ms": 955360,
+   "end_ms": 957199,
+   "text": "kind of feel like LM are kind of like"
+  },
+  {
+   "start_ms": 957199,
+   "end_ms": 958959,
+   "text": "very similar. They can remember Shaw"
+  },
+  {
+   "start_ms": 958959,
+   "end_ms": 960399,
+   "text": "hashes and lots of different kinds of"
+  },
+  {
+   "start_ms": 960399,
+   "end_ms": 962480,
+   "text": "things very very easily. So they"
+  },
+  {
+   "start_ms": 962480,
+   "end_ms": 964399,
+   "text": "certainly have superpowers in some set"
+  },
+  {
+   "start_ms": 964399,
+   "end_ms": 966240,
+   "text": "in some respects. But they also have a"
+  },
+  {
+   "start_ms": 966240,
+   "end_ms": 968800,
+   "text": "bunch of I would say cognitive deficits."
+  },
+  {
+   "start_ms": 968800,
+   "end_ms": 971759,
+   "text": "So they hallucinate quite a bit. Um and"
+  },
+  {
+   "start_ms": 971759,
+   "end_ms": 973120,
+   "text": "they kind of make up stuff and don't"
+  },
+  {
+   "start_ms": 973120,
+   "end_ms": 975279,
+   "text": "have a very good uh sort of internal"
+  },
+  {
+   "start_ms": 975279,
+   "end_ms": 977680,
+   "text": "model of self-nowledge, not sufficient"
+  },
+  {
+   "start_ms": 977680,
+   "end_ms": 979360,
+   "text": "at least. And this has gotten better but"
+  },
+  {
+   "start_ms": 979360,
+   "end_ms": 981600,
+   "text": "not perfect. They display jagged"
+  },
+  {
+   "start_ms": 981600,
+   "end_ms": 982800,
+   "text": "intelligence. So they're going to be"
+  },
+  {
+   "start_ms": 982800,
+   "end_ms": 984480,
+   "text": "superhuman in some problems solving"
+  },
+  {
+   "start_ms": 984480,
+   "end_ms": 986000,
+   "text": "domains. And then they're going to make"
+  },
+  {
+   "start_ms": 986000,
+   "end_ms": 987680,
+   "text": "mistakes that basically no human will"
+  },
+  {
+   "start_ms": 987680,
+   "end_ms": 989920,
+   "text": "make. like you know they will insist"
+  },
+  {
+   "start_ms": 989920,
+   "end_ms": 992560,
+   "text": "that 9.11 is greater than 9.9 or that"
+  },
+  {
+   "start_ms": 992560,
+   "end_ms": 994240,
+   "text": "there are two Rs in strawberry these are"
+  },
+  {
+   "start_ms": 994240,
+   "end_ms": 996160,
+   "text": "some famous examples but basically there"
+  },
+  {
+   "start_ms": 996160,
+   "end_ms": 998880,
+   "text": "are rough edges that you can trip on so"
+  },
+  {
+   "start_ms": 998880,
+   "end_ms": 1000320,
+   "text": "that's kind of I think also kind of"
+  },
+  {
+   "start_ms": 1000320,
+   "end_ms": 1003279,
+   "text": "unique um they also kind of suffer from"
+  },
+  {
+   "start_ms": 1003279,
+   "end_ms": 1006880,
+   "text": "entrograde amnesia um so uh and I think"
+  },
+  {
+   "start_ms": 1006880,
+   "end_ms": 1008079,
+   "text": "I'm alluding to the fact that if you"
+  },
+  {
+   "start_ms": 1008079,
+   "end_ms": 1009279,
+   "text": "have a co-orker who joins your"
+  },
+  {
+   "start_ms": 1009279,
+   "end_ms": 1011440,
+   "text": "organization this co-orker will over"
+  },
+  {
+   "start_ms": 1011440,
+   "end_ms": 1014160,
+   "text": "time learn your organization and uh they"
+  },
+  {
+   "start_ms": 1014160,
+   "end_ms": 1015920,
+   "text": "will understand and gain like a huge"
+  },
+  {
+   "start_ms": 1015920,
+   "end_ms": 1017759,
+   "text": "amount of context on the organization"
+  },
+  {
+   "start_ms": 1017759,
+   "end_ms": 1019600,
+   "text": "and they go home and they sleep and they"
+  },
+  {
+   "start_ms": 1019600,
+   "end_ms": 1021120,
+   "text": "consolidate knowledge and they develop"
+  },
+  {
+   "start_ms": 1021120,
+   "end_ms": 1023440,
+   "text": "expertise over time. LLMs don't natively"
+  },
+  {
+   "start_ms": 1023440,
+   "end_ms": 1024640,
+   "text": "do this and this is not something that"
+  },
+  {
+   "start_ms": 1024640,
+   "end_ms": 1026400,
+   "text": "has really been solved in the R&D of"
+  },
+  {
+   "start_ms": 1026400,
+   "end_ms": 1029280,
+   "text": "LLM. I think um and so context windows"
+  },
+  {
+   "start_ms": 1029280,
+   "end_ms": 1030559,
+   "text": "are really kind of like working memory"
+  },
+  {
+   "start_ms": 1030559,
+   "end_ms": 1032000,
+   "text": "and you have to sort of program the"
+  },
+  {
+   "start_ms": 1032000,
+   "end_ms": 1033600,
+   "text": "working memory quite directly because"
+  },
+  {
+   "start_ms": 1033600,
+   "end_ms": 1035039,
+   "text": "they don't just kind of like get smarter"
+  },
+  {
+   "start_ms": 1035039,
+   "end_ms": 1037039,
+   "text": "by uh by default and I think a lot of"
+  },
+  {
+   "start_ms": 1037039,
+   "end_ms": 1039039,
+   "text": "people get tripped up by the analogies"
+  },
+  {
+   "start_ms": 1039039,
+   "end_ms": 1042240,
+   "text": "uh in this way. Uh in popular culture I"
+  },
+  {
+   "start_ms": 1042240,
+   "end_ms": 1043919,
+   "text": "recommend people watch these two movies"
+  },
+  {
+   "start_ms": 1043919,
+   "end_ms": 1046079,
+   "text": "uh Momento and 51st dates. In both of"
+  },
+  {
+   "start_ms": 1046079,
+   "end_ms": 1047760,
+   "text": "these movies, the protagonists, their"
+  },
+  {
+   "start_ms": 1047760,
+   "end_ms": 1049840,
+   "text": "weights are fixed and their context"
+  },
+  {
+   "start_ms": 1049840,
+   "end_ms": 1052160,
+   "text": "windows gets wiped every single morning"
+  },
+  {
+   "start_ms": 1052160,
+   "end_ms": 1054240,
+   "text": "and it's really problematic to go to"
+  },
+  {
+   "start_ms": 1054240,
+   "end_ms": 1055760,
+   "text": "work or have relationships when this"
+  },
+  {
+   "start_ms": 1055760,
+   "end_ms": 1057520,
+   "text": "happens and this happens to all the"
+  },
+  {
+   "start_ms": 1057520,
+   "end_ms": 1059600,
+   "text": "time. I guess one more thing I would"
+  },
+  {
+   "start_ms": 1059600,
+   "end_ms": 1062320,
+   "text": "point to is security kind of related"
+  },
+  {
+   "start_ms": 1062320,
+   "end_ms": 1064320,
+   "text": "limitations of the use of LLM. So for"
+  },
+  {
+   "start_ms": 1064320,
+   "end_ms": 1066400,
+   "text": "example, LLMs are quite gullible. Uh"
+  },
+  {
+   "start_ms": 1066400,
+   "end_ms": 1068240,
+   "text": "they are susceptible to prompt injection"
+  },
+  {
+   "start_ms": 1068240,
+   "end_ms": 1070799,
+   "text": "risks. They might leak your data etc."
+  },
+  {
+   "start_ms": 1070799,
+   "end_ms": 1072799,
+   "text": "And so um and there's many other"
+  },
+  {
+   "start_ms": 1072799,
+   "end_ms": 1075280,
+   "text": "considerations uh security related. So,"
+  },
+  {
+   "start_ms": 1075280,
+   "end_ms": 1077520,
+   "text": "so basically long story short, you have"
+  },
+  {
+   "start_ms": 1077520,
+   "end_ms": 1080000,
+   "text": "to load your you have to load your you"
+  },
+  {
+   "start_ms": 1080000,
+   "end_ms": 1081280,
+   "text": "have to simultaneously think through"
+  },
+  {
+   "start_ms": 1081280,
+   "end_ms": 1083200,
+   "text": "this superhuman thing that has a bunch"
+  },
+  {
+   "start_ms": 1083200,
+   "end_ms": 1085440,
+   "text": "of cognitive deficits and issues. How do"
+  },
+  {
+   "start_ms": 1085440,
+   "end_ms": 1087760,
+   "text": "we and yet they are extremely like"
+  },
+  {
+   "start_ms": 1087760,
+   "end_ms": 1090640,
+   "text": "useful and so how do we program them and"
+  },
+  {
+   "start_ms": 1090640,
+   "end_ms": 1092400,
+   "text": "how do we work around their deficits and"
+  },
+  {
+   "start_ms": 1092400,
+   "end_ms": 1095760,
+   "text": "enjoy their superhuman powers."
+  },
+  {
+   "start_ms": 1095760,
+   "end_ms": 1097440,
+   "text": "So what I want to switch to now is talk"
+  },
+  {
+   "start_ms": 1097440,
+   "end_ms": 1098960,
+   "text": "about the opportunities of how do we use"
+  },
+  {
+   "start_ms": 1098960,
+   "end_ms": 1100720,
+   "text": "these models and what are some of the"
+  },
+  {
+   "start_ms": 1100720,
+   "end_ms": 1102400,
+   "text": "biggest opportunities. This is not a"
+  },
+  {
+   "start_ms": 1102400,
+   "end_ms": 1103520,
+   "text": "comprehensive list just some of the"
+  },
+  {
+   "start_ms": 1103520,
+   "end_ms": 1104640,
+   "text": "things that I thought were interesting"
+  },
+  {
+   "start_ms": 1104640,
+   "end_ms": 1106880,
+   "text": "for this talk. The first thing I'm kind"
+  },
+  {
+   "start_ms": 1106880,
+   "end_ms": 1109280,
+   "text": "of excited about is what I would call"
+  },
+  {
+   "start_ms": 1109280,
+   "end_ms": 1112160,
+   "text": "partial autonomy apps. So for example,"
+  },
+  {
+   "start_ms": 1112160,
+   "end_ms": 1114240,
+   "text": "let's work with the example of coding."
+  },
+  {
+   "start_ms": 1114240,
+   "end_ms": 1116559,
+   "text": "You can certainly go to chacht directly"
+  },
+  {
+   "start_ms": 1116559,
+   "end_ms": 1118080,
+   "text": "and you can start copy pasting code"
+  },
+  {
+   "start_ms": 1118080,
+   "end_ms": 1120960,
+   "text": "around and copyping bug reports and"
+  },
+  {
+   "start_ms": 1120960,
+   "end_ms": 1122400,
+   "text": "stuff around and getting code and copy"
+  },
+  {
+   "start_ms": 1122400,
+   "end_ms": 1124160,
+   "text": "pasting everything around. Why would you"
+  },
+  {
+   "start_ms": 1124160,
+   "end_ms": 1125440,
+   "text": "why would you do that? Why would you go"
+  },
+  {
+   "start_ms": 1125440,
+   "end_ms": 1127120,
+   "text": "directly to the operating system? It"
+  },
+  {
+   "start_ms": 1127120,
+   "end_ms": 1128480,
+   "text": "makes a lot more sense to have an app"
+  },
+  {
+   "start_ms": 1128480,
+   "end_ms": 1130720,
+   "text": "dedicated for this. And so I think many"
+  },
+  {
+   "start_ms": 1130720,
+   "end_ms": 1133760,
+   "text": "of you uh use uh cursor. I do as well."
+  },
+  {
+   "start_ms": 1133760,
+   "end_ms": 1136320,
+   "text": "And uh cursor is kind of like the thing"
+  },
+  {
+   "start_ms": 1136320,
+   "end_ms": 1137760,
+   "text": "you want instead. You don't want to just"
+  },
+  {
+   "start_ms": 1137760,
+   "end_ms": 1139760,
+   "text": "directly go to the chash apt. And I"
+  },
+  {
+   "start_ms": 1139760,
+   "end_ms": 1141440,
+   "text": "think cursor is a very good example of"
+  },
+  {
+   "start_ms": 1141440,
+   "end_ms": 1143760,
+   "text": "an early LLM app that has a bunch of"
+  },
+  {
+   "start_ms": 1143760,
+   "end_ms": 1146160,
+   "text": "properties that I think are um useful"
+  },
+  {
+   "start_ms": 1146160,
+   "end_ms": 1148000,
+   "text": "across all the LLM apps. So in"
+  },
+  {
+   "start_ms": 1148000,
+   "end_ms": 1149679,
+   "text": "particular, you will notice that we have"
+  },
+  {
+   "start_ms": 1149679,
+   "end_ms": 1152000,
+   "text": "a traditional interface that allows a"
+  },
+  {
+   "start_ms": 1152000,
+   "end_ms": 1153840,
+   "text": "human to go in and do all the work"
+  },
+  {
+   "start_ms": 1153840,
+   "end_ms": 1156480,
+   "text": "manually just as before. But in addition"
+  },
+  {
+   "start_ms": 1156480,
+   "end_ms": 1157840,
+   "text": "to that, we now have this LLM"
+  },
+  {
+   "start_ms": 1157840,
+   "end_ms": 1159360,
+   "text": "integration that allows us to go in"
+  },
+  {
+   "start_ms": 1159360,
+   "end_ms": 1161919,
+   "text": "bigger chunks. And so some of the"
+  },
+  {
+   "start_ms": 1161919,
+   "end_ms": 1163520,
+   "text": "properties of LLM apps that I think are"
+  },
+  {
+   "start_ms": 1163520,
+   "end_ms": 1165840,
+   "text": "shared and useful to point out. Number"
+  },
+  {
+   "start_ms": 1165840,
+   "end_ms": 1168080,
+   "text": "one, the LLMs basically do a ton of the"
+  },
+  {
+   "start_ms": 1168080,
+   "end_ms": 1171200,
+   "text": "context management. Um, number two, they"
+  },
+  {
+   "start_ms": 1171200,
+   "end_ms": 1173200,
+   "text": "orchestrate multiple calls to LLMs,"
+  },
+  {
+   "start_ms": 1173200,
+   "end_ms": 1174960,
+   "text": "right? So in the case of cursor, there's"
+  },
+  {
+   "start_ms": 1174960,
+   "end_ms": 1176960,
+   "text": "under the hood embedding models for all"
+  },
+  {
+   "start_ms": 1176960,
+   "end_ms": 1179200,
+   "text": "your files, the actual chat models,"
+  },
+  {
+   "start_ms": 1179200,
+   "end_ms": 1181840,
+   "text": "models that apply diffs to the code, and"
+  },
+  {
+   "start_ms": 1181840,
+   "end_ms": 1183919,
+   "text": "this is all orchestrated for you. A"
+  },
+  {
+   "start_ms": 1183919,
+   "end_ms": 1186080,
+   "text": "really big one that uh I think also"
+  },
+  {
+   "start_ms": 1186080,
+   "end_ms": 1188480,
+   "text": "maybe not fully appreciated always is"
+  },
+  {
+   "start_ms": 1188480,
+   "end_ms": 1190480,
+   "text": "application specific uh GUI and the"
+  },
+  {
+   "start_ms": 1190480,
+   "end_ms": 1193120,
+   "text": "importance of it. Um because you don't"
+  },
+  {
+   "start_ms": 1193120,
+   "end_ms": 1194559,
+   "text": "just want to talk to the operating"
+  },
+  {
+   "start_ms": 1194559,
+   "end_ms": 1196559,
+   "text": "system directly in text. Text is very"
+  },
+  {
+   "start_ms": 1196559,
+   "end_ms": 1199039,
+   "text": "hard to read, interpret, understand and"
+  },
+  {
+   "start_ms": 1199039,
+   "end_ms": 1200480,
+   "text": "also like you don't want to take some of"
+  },
+  {
+   "start_ms": 1200480,
+   "end_ms": 1203120,
+   "text": "these actions natively in text. So it's"
+  },
+  {
+   "start_ms": 1203120,
+   "end_ms": 1205039,
+   "text": "much better to just see a diff as like"
+  },
+  {
+   "start_ms": 1205039,
+   "end_ms": 1206799,
+   "text": "red and green change and you can see"
+  },
+  {
+   "start_ms": 1206799,
+   "end_ms": 1208480,
+   "text": "what's being added is subtracted. It's"
+  },
+  {
+   "start_ms": 1208480,
+   "end_ms": 1210240,
+   "text": "much easier to just do command Y to"
+  },
+  {
+   "start_ms": 1210240,
+   "end_ms": 1211919,
+   "text": "accept or command N to reject. I"
+  },
+  {
+   "start_ms": 1211919,
+   "end_ms": 1213120,
+   "text": "shouldn't have to type it in text,"
+  },
+  {
+   "start_ms": 1213120,
+   "end_ms": 1215520,
+   "text": "right? So, a guey allows a human to"
+  },
+  {
+   "start_ms": 1215520,
+   "end_ms": 1217840,
+   "text": "audit the work of these fallible systems"
+  },
+  {
+   "start_ms": 1217840,
+   "end_ms": 1220000,
+   "text": "and to go faster. I'm going to come back"
+  },
+  {
+   "start_ms": 1220000,
+   "end_ms": 1221760,
+   "text": "to this point a little bit uh later as"
+  },
+  {
+   "start_ms": 1221760,
+   "end_ms": 1223840,
+   "text": "well. And the last kind of feature I"
+  },
+  {
+   "start_ms": 1223840,
+   "end_ms": 1225200,
+   "text": "want to point out is that there's what I"
+  },
+  {
+   "start_ms": 1225200,
+   "end_ms": 1227679,
+   "text": "call the autonomy slider. So, for"
+  },
+  {
+   "start_ms": 1227679,
+   "end_ms": 1229440,
+   "text": "example, in cursor, you can just do tap"
+  },
+  {
+   "start_ms": 1229440,
+   "end_ms": 1231520,
+   "text": "completion. You're mostly in charge. You"
+  },
+  {
+   "start_ms": 1231520,
+   "end_ms": 1233600,
+   "text": "can select a chunk of code and command K"
+  },
+  {
+   "start_ms": 1233600,
+   "end_ms": 1236000,
+   "text": "to change just that chunk of code. You"
+  },
+  {
+   "start_ms": 1236000,
+   "end_ms": 1237919,
+   "text": "can do command L to change the entire"
+  },
+  {
+   "start_ms": 1237919,
+   "end_ms": 1240400,
+   "text": "file. Or you can do command I which just"
+  },
+  {
+   "start_ms": 1240400,
+   "end_ms": 1242159,
+   "text": "you know let it rip do whatever you want"
+  },
+  {
+   "start_ms": 1242159,
+   "end_ms": 1244080,
+   "text": "in the entire repo and that's the sort"
+  },
+  {
+   "start_ms": 1244080,
+   "end_ms": 1246400,
+   "text": "of full autonomy agent agentic version"
+  },
+  {
+   "start_ms": 1246400,
+   "end_ms": 1248320,
+   "text": "and so you are in charge of the autonomy"
+  },
+  {
+   "start_ms": 1248320,
+   "end_ms": 1250159,
+   "text": "slider and depending on the complexity"
+  },
+  {
+   "start_ms": 1250159,
+   "end_ms": 1253039,
+   "text": "of the task at hand you can uh tune the"
+  },
+  {
+   "start_ms": 1253039,
+   "end_ms": 1254320,
+   "text": "amount of autonomy that you're willing"
+  },
+  {
+   "start_ms": 1254320,
+   "end_ms": 1257120,
+   "text": "to give up uh for that task maybe to"
+  },
+  {
+   "start_ms": 1257120,
+   "end_ms": 1258559,
+   "text": "show one more example of a fairly"
+  },
+  {
+   "start_ms": 1258559,
+   "end_ms": 1263039,
+   "text": "successful LLM app uh perplexity um it"
+  },
+  {
+   "start_ms": 1263039,
+   "end_ms": 1264640,
+   "text": "also has very similar features to what"
+  },
+  {
+   "start_ms": 1264640,
+   "end_ms": 1267200,
+   "text": "I've just pointed out to in cursor uh it"
+  },
+  {
+   "start_ms": 1267200,
+   "end_ms": 1268720,
+   "text": "packages up a lot of the information. It"
+  },
+  {
+   "start_ms": 1268720,
+   "end_ms": 1270960,
+   "text": "orchestrates multiple LLMs. It's got a"
+  },
+  {
+   "start_ms": 1270960,
+   "end_ms": 1273440,
+   "text": "GUI that allows you to audit some of its"
+  },
+  {
+   "start_ms": 1273440,
+   "end_ms": 1275600,
+   "text": "work. So, for example, it will site"
+  },
+  {
+   "start_ms": 1275600,
+   "end_ms": 1277280,
+   "text": "sources and you can imagine inspecting"
+  },
+  {
+   "start_ms": 1277280,
+   "end_ms": 1278960,
+   "text": "them. And it's got an autonomy slider."
+  },
+  {
+   "start_ms": 1278960,
+   "end_ms": 1280640,
+   "text": "You can either just do a quick search or"
+  },
+  {
+   "start_ms": 1280640,
+   "end_ms": 1282320,
+   "text": "you can do research or you can do deep"
+  },
+  {
+   "start_ms": 1282320,
+   "end_ms": 1284320,
+   "text": "research and come back 10 minutes later."
+  },
+  {
+   "start_ms": 1284320,
+   "end_ms": 1285679,
+   "text": "So, this is all just varying levels of"
+  },
+  {
+   "start_ms": 1285679,
+   "end_ms": 1287679,
+   "text": "autonomy that you give up to the tool."
+  },
+  {
+   "start_ms": 1287679,
+   "end_ms": 1290159,
+   "text": "So, I guess my question is I feel like a"
+  },
+  {
+   "start_ms": 1290159,
+   "end_ms": 1292000,
+   "text": "lot of software will become partially"
+  },
+  {
+   "start_ms": 1292000,
+   "end_ms": 1293520,
+   "text": "autonomous. I'm trying to think through"
+  },
+  {
+   "start_ms": 1293520,
+   "end_ms": 1295280,
+   "text": "like what does that look like? And for"
+  },
+  {
+   "start_ms": 1295280,
+   "end_ms": 1296960,
+   "text": "many of you who maintain products and"
+  },
+  {
+   "start_ms": 1296960,
+   "end_ms": 1298960,
+   "text": "services, how are you going to make your"
+  },
+  {
+   "start_ms": 1298960,
+   "end_ms": 1300240,
+   "text": "products and services partially"
+  },
+  {
+   "start_ms": 1300240,
+   "end_ms": 1302720,
+   "text": "autonomous? Can an LLM see everything"
+  },
+  {
+   "start_ms": 1302720,
+   "end_ms": 1305120,
+   "text": "that a human can see? Can an LLM act in"
+  },
+  {
+   "start_ms": 1305120,
+   "end_ms": 1307039,
+   "text": "all the ways that a human could act? And"
+  },
+  {
+   "start_ms": 1307039,
+   "end_ms": 1309440,
+   "text": "can humans supervise and stay in the"
+  },
+  {
+   "start_ms": 1309440,
+   "end_ms": 1310880,
+   "text": "loop of this activity? Because again,"
+  },
+  {
+   "start_ms": 1310880,
+   "end_ms": 1312320,
+   "text": "these are fallible systems that aren't"
+  },
+  {
+   "start_ms": 1312320,
+   "end_ms": 1314880,
+   "text": "yet perfect. And what does a diff look"
+  },
+  {
+   "start_ms": 1314880,
+   "end_ms": 1316559,
+   "text": "like in Photoshop or something like"
+  },
+  {
+   "start_ms": 1316559,
+   "end_ms": 1318799,
+   "text": "that? You know, and also a lot of the"
+  },
+  {
+   "start_ms": 1318799,
+   "end_ms": 1320080,
+   "text": "traditional software right now, it has"
+  },
+  {
+   "start_ms": 1320080,
+   "end_ms": 1321840,
+   "text": "all these switches and all this kind of"
+  },
+  {
+   "start_ms": 1321840,
+   "end_ms": 1323360,
+   "text": "stuff that's all designed for human. All"
+  },
+  {
+   "start_ms": 1323360,
+   "end_ms": 1324720,
+   "text": "of this has to change and become"
+  },
+  {
+   "start_ms": 1324720,
+   "end_ms": 1327760,
+   "text": "accessible to LLMs."
+  },
+  {
+   "start_ms": 1327760,
+   "end_ms": 1329520,
+   "text": "So, one thing I want to stress with a"
+  },
+  {
+   "start_ms": 1329520,
+   "end_ms": 1331120,
+   "text": "lot of these LLM apps that I'm not sure"
+  },
+  {
+   "start_ms": 1331120,
+   "end_ms": 1334240,
+   "text": "gets as much attention as it should is"
+  },
+  {
+   "start_ms": 1334240,
+   "end_ms": 1336799,
+   "text": "um we we're now kind of like cooperating"
+  },
+  {
+   "start_ms": 1336799,
+   "end_ms": 1338640,
+   "text": "with AIS and usually they are doing the"
+  },
+  {
+   "start_ms": 1338640,
+   "end_ms": 1340159,
+   "text": "generation and we as humans are doing"
+  },
+  {
+   "start_ms": 1340159,
+   "end_ms": 1342559,
+   "text": "the verification. It is in our interest"
+  },
+  {
+   "start_ms": 1342559,
+   "end_ms": 1344480,
+   "text": "to make this loop go as fast as"
+  },
+  {
+   "start_ms": 1344480,
+   "end_ms": 1345760,
+   "text": "possible. So, we're getting a lot of"
+  },
+  {
+   "start_ms": 1345760,
+   "end_ms": 1348000,
+   "text": "work done. There are two major ways that"
+  },
+  {
+   "start_ms": 1348000,
+   "end_ms": 1350400,
+   "text": "I think uh this can be done. Number one,"
+  },
+  {
+   "start_ms": 1350400,
+   "end_ms": 1352720,
+   "text": "you can speed up verification a lot. Um,"
+  },
+  {
+   "start_ms": 1352720,
+   "end_ms": 1354240,
+   "text": "and I think guies, for example, are"
+  },
+  {
+   "start_ms": 1354240,
+   "end_ms": 1356080,
+   "text": "extremely important to this because a"
+  },
+  {
+   "start_ms": 1356080,
+   "end_ms": 1359280,
+   "text": "guey utilizes your computer vision GPU"
+  },
+  {
+   "start_ms": 1359280,
+   "end_ms": 1361360,
+   "text": "in all of our head. Reading text is"
+  },
+  {
+   "start_ms": 1361360,
+   "end_ms": 1363200,
+   "text": "effortful and it's not fun, but looking"
+  },
+  {
+   "start_ms": 1363200,
+   "end_ms": 1365760,
+   "text": "at stuff is fun and it's it's just a"
+  },
+  {
+   "start_ms": 1365760,
+   "end_ms": 1367440,
+   "text": "kind of like a highway to your brain."
+  },
+  {
+   "start_ms": 1367440,
+   "end_ms": 1369679,
+   "text": "So, I think guies are very useful for"
+  },
+  {
+   "start_ms": 1369679,
+   "end_ms": 1371679,
+   "text": "auditing systems and visual"
+  },
+  {
+   "start_ms": 1371679,
+   "end_ms": 1373600,
+   "text": "representations in general. And number"
+  },
+  {
+   "start_ms": 1373600,
+   "end_ms": 1376080,
+   "text": "two, I would say is we have to keep the"
+  },
+  {
+   "start_ms": 1376080,
+   "end_ms": 1378880,
+   "text": "AI on the leash. We I think a lot of"
+  },
+  {
+   "start_ms": 1378880,
+   "end_ms": 1380640,
+   "text": "people are getting way over excited with"
+  },
+  {
+   "start_ms": 1380640,
+   "end_ms": 1383600,
+   "text": "AI agents and uh it's not useful to me"
+  },
+  {
+   "start_ms": 1383600,
+   "end_ms": 1385840,
+   "text": "to get a diff of 10,000 lines of code to"
+  },
+  {
+   "start_ms": 1385840,
+   "end_ms": 1387919,
+   "text": "my repo. Like I have to I'm still the"
+  },
+  {
+   "start_ms": 1387919,
+   "end_ms": 1389200,
+   "text": "bottleneck, right? Even though that"
+  },
+  {
+   "start_ms": 1389200,
+   "end_ms": 1391120,
+   "text": "10,00 lines come out instantly, I have"
+  },
+  {
+   "start_ms": 1391120,
+   "end_ms": 1392240,
+   "text": "to make sure that this thing is not"
+  },
+  {
+   "start_ms": 1392240,
+   "end_ms": 1395360,
+   "text": "introducing bugs. It's just like and"
+  },
+  {
+   "start_ms": 1395360,
+   "end_ms": 1396559,
+   "text": "that it's doing the correct thing,"
+  },
+  {
+   "start_ms": 1396559,
+   "end_ms": 1397840,
+   "text": "right? And that there's no security"
+  },
+  {
+   "start_ms": 1397840,
+   "end_ms": 1402880,
+   "text": "issues and so on. So um I think that um"
+  },
+  {
+   "start_ms": 1402880,
+   "end_ms": 1405440,
+   "text": "yeah basically you we have to sort of"
+  },
+  {
+   "start_ms": 1405440,
+   "end_ms": 1408240,
+   "text": "like it's in our interest to make the"
+  },
+  {
+   "start_ms": 1408240,
+   "end_ms": 1410320,
+   "text": "the flow of these two go very very fast"
+  },
+  {
+   "start_ms": 1410320,
+   "end_ms": 1412159,
+   "text": "and we have to somehow keep the AI on"
+  },
+  {
+   "start_ms": 1412159,
+   "end_ms": 1413120,
+   "text": "the leash because it gets way too"
+  },
+  {
+   "start_ms": 1413120,
+   "end_ms": 1415280,
+   "text": "overreactive. It's uh it's kind of like"
+  },
+  {
+   "start_ms": 1415280,
+   "end_ms": 1417280,
+   "text": "this. This is how I feel when I do AI"
+  },
+  {
+   "start_ms": 1417280,
+   "end_ms": 1419200,
+   "text": "assisted coding. If I'm just bite coding"
+  },
+  {
+   "start_ms": 1419200,
+   "end_ms": 1420880,
+   "text": "everything is nice and great but if I'm"
+  },
+  {
+   "start_ms": 1420880,
+   "end_ms": 1422400,
+   "text": "actually trying to get work done it's"
+  },
+  {
+   "start_ms": 1422400,
+   "end_ms": 1424720,
+   "text": "not so great to have an overreactive uh"
+  },
+  {
+   "start_ms": 1424720,
+   "end_ms": 1427280,
+   "text": "agent doing all this kind of stuff. So"
+  },
+  {
+   "start_ms": 1427280,
+   "end_ms": 1428799,
+   "text": "this slide is not very good. I'm sorry,"
+  },
+  {
+   "start_ms": 1428799,
+   "end_ms": 1431120,
+   "text": "but I guess I'm trying to develop like"
+  },
+  {
+   "start_ms": 1431120,
+   "end_ms": 1433840,
+   "text": "many of you some ways of utilizing these"
+  },
+  {
+   "start_ms": 1433840,
+   "end_ms": 1435760,
+   "text": "agents in my coding workflow and to do"
+  },
+  {
+   "start_ms": 1435760,
+   "end_ms": 1438080,
+   "text": "AI assisted coding. And in my own work,"
+  },
+  {
+   "start_ms": 1438080,
+   "end_ms": 1439840,
+   "text": "I'm always scared to get way too big"
+  },
+  {
+   "start_ms": 1439840,
+   "end_ms": 1442240,
+   "text": "diffs. I always go in small incremental"
+  },
+  {
+   "start_ms": 1442240,
+   "end_ms": 1444159,
+   "text": "chunks. I want to make sure that"
+  },
+  {
+   "start_ms": 1444159,
+   "end_ms": 1446159,
+   "text": "everything is good. I want to spin this"
+  },
+  {
+   "start_ms": 1446159,
+   "end_ms": 1449120,
+   "text": "loop very very fast and um I sort of"
+  },
+  {
+   "start_ms": 1449120,
+   "end_ms": 1450799,
+   "text": "work on small chunks of single concrete"
+  },
+  {
+   "start_ms": 1450799,
+   "end_ms": 1453200,
+   "text": "thing. Uh and so I think many of you"
+  },
+  {
+   "start_ms": 1453200,
+   "end_ms": 1454640,
+   "text": "probably are developing similar ways of"
+  },
+  {
+   "start_ms": 1454640,
+   "end_ms": 1457600,
+   "text": "working with the with LLMs."
+  },
+  {
+   "start_ms": 1457600,
+   "end_ms": 1459600,
+   "text": "Um, I also saw a number of blog posts"
+  },
+  {
+   "start_ms": 1459600,
+   "end_ms": 1462240,
+   "text": "that try to develop these best practices"
+  },
+  {
+   "start_ms": 1462240,
+   "end_ms": 1464000,
+   "text": "for working with LLMs. And here's one"
+  },
+  {
+   "start_ms": 1464000,
+   "end_ms": 1465360,
+   "text": "that I read recently and I thought was"
+  },
+  {
+   "start_ms": 1465360,
+   "end_ms": 1466799,
+   "text": "quite good. And it kind of discussed"
+  },
+  {
+   "start_ms": 1466799,
+   "end_ms": 1468240,
+   "text": "some techniques and some of them have to"
+  },
+  {
+   "start_ms": 1468240,
+   "end_ms": 1469919,
+   "text": "do with how you keep the AI on the"
+  },
+  {
+   "start_ms": 1469919,
+   "end_ms": 1472000,
+   "text": "leash. And so, as an example, if you are"
+  },
+  {
+   "start_ms": 1472000,
+   "end_ms": 1474960,
+   "text": "prompting, if your prompt is vague, then"
+  },
+  {
+   "start_ms": 1474960,
+   "end_ms": 1476960,
+   "text": "uh the AI might not do exactly what you"
+  },
+  {
+   "start_ms": 1476960,
+   "end_ms": 1478880,
+   "text": "wanted and in that case, verification"
+  },
+  {
+   "start_ms": 1478880,
+   "end_ms": 1480240,
+   "text": "will fail. You're going to ask for"
+  },
+  {
+   "start_ms": 1480240,
+   "end_ms": 1482080,
+   "text": "something else. If a verification fails,"
+  },
+  {
+   "start_ms": 1482080,
+   "end_ms": 1483679,
+   "text": "then you're going to start spinning. So"
+  },
+  {
+   "start_ms": 1483679,
+   "end_ms": 1485120,
+   "text": "it makes a lot more sense to spend a bit"
+  },
+  {
+   "start_ms": 1485120,
+   "end_ms": 1486799,
+   "text": "more time to be more concrete in your"
+  },
+  {
+   "start_ms": 1486799,
+   "end_ms": 1488480,
+   "text": "prompts which increases the probability"
+  },
+  {
+   "start_ms": 1488480,
+   "end_ms": 1490240,
+   "text": "of successful verification and you can"
+  },
+  {
+   "start_ms": 1490240,
+   "end_ms": 1492080,
+   "text": "move forward. And so I think a lot of us"
+  },
+  {
+   "start_ms": 1492080,
+   "end_ms": 1494080,
+   "text": "are going to end up finding um kind of"
+  },
+  {
+   "start_ms": 1494080,
+   "end_ms": 1496320,
+   "text": "techniques like this. I think in my own"
+  },
+  {
+   "start_ms": 1496320,
+   "end_ms": 1497840,
+   "text": "work as well I'm currently interested in"
+  },
+  {
+   "start_ms": 1497840,
+   "end_ms": 1500080,
+   "text": "uh what education looks like in um"
+  },
+  {
+   "start_ms": 1500080,
+   "end_ms": 1501840,
+   "text": "together with kind of like now that we"
+  },
+  {
+   "start_ms": 1501840,
+   "end_ms": 1504480,
+   "text": "have AI uh and LLMs what does education"
+  },
+  {
+   "start_ms": 1504480,
+   "end_ms": 1507039,
+   "text": "look like? And I think a a large amount"
+  },
+  {
+   "start_ms": 1507039,
+   "end_ms": 1509679,
+   "text": "of thought for me goes into how we keep"
+  },
+  {
+   "start_ms": 1509679,
+   "end_ms": 1511440,
+   "text": "AI on the leash. I don't think it just"
+  },
+  {
+   "start_ms": 1511440,
+   "end_ms": 1513200,
+   "text": "works to go to chat and be like, \"Hey,"
+  },
+  {
+   "start_ms": 1513200,
+   "end_ms": 1514799,
+   "text": "teach me physics.\" I don't think this"
+  },
+  {
+   "start_ms": 1514799,
+   "end_ms": 1516880,
+   "text": "works because the AI is like gets lost"
+  },
+  {
+   "start_ms": 1516880,
+   "end_ms": 1518799,
+   "text": "in the woods. And so for me, this is"
+  },
+  {
+   "start_ms": 1518799,
+   "end_ms": 1520880,
+   "text": "actually two separate apps. For example,"
+  },
+  {
+   "start_ms": 1520880,
+   "end_ms": 1522640,
+   "text": "there's an app for a teacher that"
+  },
+  {
+   "start_ms": 1522640,
+   "end_ms": 1524880,
+   "text": "creates courses and then there's an app"
+  },
+  {
+   "start_ms": 1524880,
+   "end_ms": 1526480,
+   "text": "that takes courses and serves them to"
+  },
+  {
+   "start_ms": 1526480,
+   "end_ms": 1529120,
+   "text": "students. And in both cases, we now have"
+  },
+  {
+   "start_ms": 1529120,
+   "end_ms": 1531200,
+   "text": "this intermediate artifact of a course"
+  },
+  {
+   "start_ms": 1531200,
+   "end_ms": 1532720,
+   "text": "that is auditable and we can make sure"
+  },
+  {
+   "start_ms": 1532720,
+   "end_ms": 1533840,
+   "text": "it's good. We can make sure it's"
+  },
+  {
+   "start_ms": 1533840,
+   "end_ms": 1535919,
+   "text": "consistent. and the AI is kept on the"
+  },
+  {
+   "start_ms": 1535919,
+   "end_ms": 1537120,
+   "text": "leash with respect to a certain"
+  },
+  {
+   "start_ms": 1537120,
+   "end_ms": 1540240,
+   "text": "syllabus, a certain like um progression"
+  },
+  {
+   "start_ms": 1540240,
+   "end_ms": 1542640,
+   "text": "of projects and so on. And so this is"
+  },
+  {
+   "start_ms": 1542640,
+   "end_ms": 1544159,
+   "text": "one way of keeping the AI on leash and I"
+  },
+  {
+   "start_ms": 1544159,
+   "end_ms": 1545760,
+   "text": "think has a much higher likelihood of"
+  },
+  {
+   "start_ms": 1545760,
+   "end_ms": 1547760,
+   "text": "working and the AI is not getting lost"
+  },
+  {
+   "start_ms": 1547760,
+   "end_ms": 1549919,
+   "text": "in the woods."
+  },
+  {
+   "start_ms": 1549919,
+   "end_ms": 1551919,
+   "text": "One more kind of analogy I wanted to"
+  },
+  {
+   "start_ms": 1551919,
+   "end_ms": 1554480,
+   "text": "sort of allude to is I'm not I'm no"
+  },
+  {
+   "start_ms": 1554480,
+   "end_ms": 1556159,
+   "text": "stranger to partial autonomy and I kind"
+  },
+  {
+   "start_ms": 1556159,
+   "end_ms": 1557840,
+   "text": "of worked on this I think for five years"
+  },
+  {
+   "start_ms": 1557840,
+   "end_ms": 1560240,
+   "text": "at Tesla and this is also a partial"
+  },
+  {
+   "start_ms": 1560240,
+   "end_ms": 1561919,
+   "text": "autonomy product and shares a lot of the"
+  },
+  {
+   "start_ms": 1561919,
+   "end_ms": 1563520,
+   "text": "features like for example right there in"
+  },
+  {
+   "start_ms": 1563520,
+   "end_ms": 1565440,
+   "text": "the instrument panel is the GUI of the"
+  },
+  {
+   "start_ms": 1565440,
+   "end_ms": 1567600,
+   "text": "autopilot so it's showing me what the"
+  },
+  {
+   "start_ms": 1567600,
+   "end_ms": 1569200,
+   "text": "what the neural network sees and so on"
+  },
+  {
+   "start_ms": 1569200,
+   "end_ms": 1570799,
+   "text": "and we have the autonomy slider where"
+  },
+  {
+   "start_ms": 1570799,
+   "end_ms": 1573440,
+   "text": "over the course of my tenure there we"
+  },
+  {
+   "start_ms": 1573440,
+   "end_ms": 1575600,
+   "text": "did more and more autonomous tasks for"
+  },
+  {
+   "start_ms": 1575600,
+   "end_ms": 1578320,
+   "text": "the user and maybe the story that I"
+  },
+  {
+   "start_ms": 1578320,
+   "end_ms": 1581120,
+   "text": "wanted to tell very briefly is uh"
+  },
+  {
+   "start_ms": 1581120,
+   "end_ms": 1582640,
+   "text": "actually the first time I drove a"
+  },
+  {
+   "start_ms": 1582640,
+   "end_ms": 1585200,
+   "text": "self-driving vehicle was in 2013 and I"
+  },
+  {
+   "start_ms": 1585200,
+   "end_ms": 1587279,
+   "text": "had a friend who worked at Whimo and uh"
+  },
+  {
+   "start_ms": 1587279,
+   "end_ms": 1589120,
+   "text": "he offered to give me a drive around"
+  },
+  {
+   "start_ms": 1589120,
+   "end_ms": 1591520,
+   "text": "Palo Alto. I took this picture using"
+  },
+  {
+   "start_ms": 1591520,
+   "end_ms": 1593919,
+   "text": "Google Glass at the time and many of you"
+  },
+  {
+   "start_ms": 1593919,
+   "end_ms": 1595279,
+   "text": "are so young that you might not even"
+  },
+  {
+   "start_ms": 1595279,
+   "end_ms": 1597279,
+   "text": "know what that is. Uh but uh yeah, this"
+  },
+  {
+   "start_ms": 1597279,
+   "end_ms": 1599440,
+   "text": "was like all the rage at the time. And"
+  },
+  {
+   "start_ms": 1599440,
+   "end_ms": 1600960,
+   "text": "we got into this car and we went for"
+  },
+  {
+   "start_ms": 1600960,
+   "end_ms": 1602960,
+   "text": "about a 30-minute drive around Palo Alto"
+  },
+  {
+   "start_ms": 1602960,
+   "end_ms": 1605120,
+   "text": "highways uh streets and so on. And this"
+  },
+  {
+   "start_ms": 1605120,
+   "end_ms": 1606960,
+   "text": "drive was perfect. There was zero"
+  },
+  {
+   "start_ms": 1606960,
+   "end_ms": 1609840,
+   "text": "interventions and this was 2013 which is"
+  },
+  {
+   "start_ms": 1609840,
+   "end_ms": 1612480,
+   "text": "now 12 years ago. And it kind of struck"
+  },
+  {
+   "start_ms": 1612480,
+   "end_ms": 1614000,
+   "text": "me because at the time when I had this"
+  },
+  {
+   "start_ms": 1614000,
+   "end_ms": 1616159,
+   "text": "perfect drive, this perfect demo, I felt"
+  },
+  {
+   "start_ms": 1616159,
+   "end_ms": 1619520,
+   "text": "like, wow, self-driving is imminent"
+  },
+  {
+   "start_ms": 1619520,
+   "end_ms": 1620799,
+   "text": "because this just worked. This is"
+  },
+  {
+   "start_ms": 1620799,
+   "end_ms": 1623440,
+   "text": "incredible. Um, but here we are 12 years"
+  },
+  {
+   "start_ms": 1623440,
+   "end_ms": 1624880,
+   "text": "later and we are still working on"
+  },
+  {
+   "start_ms": 1624880,
+   "end_ms": 1627039,
+   "text": "autonomy. Um, we are still working on"
+  },
+  {
+   "start_ms": 1627039,
+   "end_ms": 1629200,
+   "text": "driving agents and even now we haven't"
+  },
+  {
+   "start_ms": 1629200,
+   "end_ms": 1630799,
+   "text": "actually like really solved the problem."
+  },
+  {
+   "start_ms": 1630799,
+   "end_ms": 1632880,
+   "text": "like you may see Whimos going around and"
+  },
+  {
+   "start_ms": 1632880,
+   "end_ms": 1634960,
+   "text": "they look driverless but you know"
+  },
+  {
+   "start_ms": 1634960,
+   "end_ms": 1636799,
+   "text": "there's still a lot of teleoperation and"
+  },
+  {
+   "start_ms": 1636799,
+   "end_ms": 1638720,
+   "text": "a lot of human in the loop of a lot of"
+  },
+  {
+   "start_ms": 1638720,
+   "end_ms": 1640960,
+   "text": "this driving so we still haven't even"
+  },
+  {
+   "start_ms": 1640960,
+   "end_ms": 1642559,
+   "text": "like declared success but I think it's"
+  },
+  {
+   "start_ms": 1642559,
+   "end_ms": 1644400,
+   "text": "definitely like going to succeed at this"
+  },
+  {
+   "start_ms": 1644400,
+   "end_ms": 1646559,
+   "text": "point but it just took a long time and"
+  },
+  {
+   "start_ms": 1646559,
+   "end_ms": 1649360,
+   "text": "so I think like like this is software is"
+  },
+  {
+   "start_ms": 1649360,
+   "end_ms": 1651600,
+   "text": "really tricky I think in the same way"
+  },
+  {
+   "start_ms": 1651600,
+   "end_ms": 1654720,
+   "text": "that driving is tricky and so when I see"
+  },
+  {
+   "start_ms": 1654720,
+   "end_ms": 1656480,
+   "text": "things like oh 2025 is the year of"
+  },
+  {
+   "start_ms": 1656480,
+   "end_ms": 1658720,
+   "text": "agents I get very concerned and I kind"
+  },
+  {
+   "start_ms": 1658720,
+   "end_ms": 1661039,
+   "text": "of feel like you know this is the decade"
+  },
+  {
+   "start_ms": 1661039,
+   "end_ms": 1664080,
+   "text": "of agents and this is going to be quite"
+  },
+  {
+   "start_ms": 1664080,
+   "end_ms": 1665760,
+   "text": "some time. We need humans in the loop."
+  },
+  {
+   "start_ms": 1665760,
+   "end_ms": 1667200,
+   "text": "We need to do this carefully. This is"
+  },
+  {
+   "start_ms": 1667200,
+   "end_ms": 1671039,
+   "text": "software. Let's be serious here. One"
+  },
+  {
+   "start_ms": 1671039,
+   "end_ms": 1672880,
+   "text": "more kind of analogy that I always think"
+  },
+  {
+   "start_ms": 1672880,
+   "end_ms": 1676080,
+   "text": "through is the Iron Man suit. Uh I think"
+  },
+  {
+   "start_ms": 1676080,
+   "end_ms": 1678159,
+   "text": "this is I always love Iron Man. I think"
+  },
+  {
+   "start_ms": 1678159,
+   "end_ms": 1681360,
+   "text": "it's like so um correct in a bunch of"
+  },
+  {
+   "start_ms": 1681360,
+   "end_ms": 1682880,
+   "text": "ways with respect to technology and how"
+  },
+  {
+   "start_ms": 1682880,
+   "end_ms": 1684399,
+   "text": "it will play out. And what I love about"
+  },
+  {
+   "start_ms": 1684399,
+   "end_ms": 1685919,
+   "text": "the Iron Man suit is that it's both an"
+  },
+  {
+   "start_ms": 1685919,
+   "end_ms": 1688720,
+   "text": "augmentation and Tony Stark can drive it"
+  },
+  {
+   "start_ms": 1688720,
+   "end_ms": 1690320,
+   "text": "and it's also an agent. And in some of"
+  },
+  {
+   "start_ms": 1690320,
+   "end_ms": 1691840,
+   "text": "the movies, the Iron Man suit is quite"
+  },
+  {
+   "start_ms": 1691840,
+   "end_ms": 1693600,
+   "text": "autonomous and can fly around and find"
+  },
+  {
+   "start_ms": 1693600,
+   "end_ms": 1695279,
+   "text": "Tony and all this kind of stuff. And so"
+  },
+  {
+   "start_ms": 1695279,
+   "end_ms": 1697279,
+   "text": "this is the autonomy slider is we can be"
+  },
+  {
+   "start_ms": 1697279,
+   "end_ms": 1699039,
+   "text": "we can build augmentations or we can"
+  },
+  {
+   "start_ms": 1699039,
+   "end_ms": 1701200,
+   "text": "build agents and we kind of want to do a"
+  },
+  {
+   "start_ms": 1701200,
+   "end_ms": 1703440,
+   "text": "bit of both. But at this stage I would"
+  },
+  {
+   "start_ms": 1703440,
+   "end_ms": 1705919,
+   "text": "say working with fallible LLMs and so"
+  },
+  {
+   "start_ms": 1705919,
+   "end_ms": 1709120,
+   "text": "on. I would say you know it's less Iron"
+  },
+  {
+   "start_ms": 1709120,
+   "end_ms": 1711600,
+   "text": "Man robots and more Iron Man suits that"
+  },
+  {
+   "start_ms": 1711600,
+   "end_ms": 1713679,
+   "text": "you want to build. It's less like"
+  },
+  {
+   "start_ms": 1713679,
+   "end_ms": 1715120,
+   "text": "building flashy demos of autonomous"
+  },
+  {
+   "start_ms": 1715120,
+   "end_ms": 1716720,
+   "text": "agents and more building partial"
+  },
+  {
+   "start_ms": 1716720,
+   "end_ms": 1719679,
+   "text": "autonomy products. And these products"
+  },
+  {
+   "start_ms": 1719679,
+   "end_ms": 1721919,
+   "text": "have custom gueies and UIUX. And we're"
+  },
+  {
+   "start_ms": 1721919,
+   "end_ms": 1723840,
+   "text": "trying to um and this is done so that"
+  },
+  {
+   "start_ms": 1723840,
+   "end_ms": 1725520,
+   "text": "the generation verification loop of the"
+  },
+  {
+   "start_ms": 1725520,
+   "end_ms": 1728159,
+   "text": "human is very very fast. But we are not"
+  },
+  {
+   "start_ms": 1728159,
+   "end_ms": 1729520,
+   "text": "losing the sight of the fact that it is"
+  },
+  {
+   "start_ms": 1729520,
+   "end_ms": 1731279,
+   "text": "in principle possible to automate this"
+  },
+  {
+   "start_ms": 1731279,
+   "end_ms": 1732960,
+   "text": "work. And there should be an autonomy"
+  },
+  {
+   "start_ms": 1732960,
+   "end_ms": 1734559,
+   "text": "slider in your product. And you should"
+  },
+  {
+   "start_ms": 1734559,
+   "end_ms": 1735919,
+   "text": "be thinking about how you can slide that"
+  },
+  {
+   "start_ms": 1735919,
+   "end_ms": 1738559,
+   "text": "autonomy slider and make your product uh"
+  },
+  {
+   "start_ms": 1738559,
+   "end_ms": 1741279,
+   "text": "sort of um more autonomous over time."
+  },
+  {
+   "start_ms": 1741279,
+   "end_ms": 1742720,
+   "text": "But this is kind of how I think there's"
+  },
+  {
+   "start_ms": 1742720,
+   "end_ms": 1744240,
+   "text": "lots of opportunities in these kinds of"
+  },
+  {
+   "start_ms": 1744240,
+   "end_ms": 1746559,
+   "text": "products. I want to now switch gears a"
+  },
+  {
+   "start_ms": 1746559,
+   "end_ms": 1748159,
+   "text": "little bit and talk about one other"
+  },
+  {
+   "start_ms": 1748159,
+   "end_ms": 1749840,
+   "text": "dimension that I think is very unique."
+  },
+  {
+   "start_ms": 1749840,
+   "end_ms": 1751440,
+   "text": "Not only is there a new type of"
+  },
+  {
+   "start_ms": 1751440,
+   "end_ms": 1752960,
+   "text": "programming language that allows for"
+  },
+  {
+   "start_ms": 1752960,
+   "end_ms": 1755279,
+   "text": "autonomy in software but also as I"
+  },
+  {
+   "start_ms": 1755279,
+   "end_ms": 1756640,
+   "text": "mentioned it's programmed in English"
+  },
+  {
+   "start_ms": 1756640,
+   "end_ms": 1759039,
+   "text": "which is this natural interface and"
+  },
+  {
+   "start_ms": 1759039,
+   "end_ms": 1760559,
+   "text": "suddenly everyone is a programmer"
+  },
+  {
+   "start_ms": 1760559,
+   "end_ms": 1762240,
+   "text": "because everyone speaks natural language"
+  },
+  {
+   "start_ms": 1762240,
+   "end_ms": 1764640,
+   "text": "like English. So this is extremely"
+  },
+  {
+   "start_ms": 1764640,
+   "end_ms": 1766159,
+   "text": "bullish and very interesting to me and"
+  },
+  {
+   "start_ms": 1766159,
+   "end_ms": 1768000,
+   "text": "also completely unprecedented. I would"
+  },
+  {
+   "start_ms": 1768000,
+   "end_ms": 1769520,
+   "text": "say it it used to be the case that you"
+  },
+  {
+   "start_ms": 1769520,
+   "end_ms": 1771440,
+   "text": "need to spend five to 10 years studying"
+  },
+  {
+   "start_ms": 1771440,
+   "end_ms": 1772880,
+   "text": "something to be able to do something in"
+  },
+  {
+   "start_ms": 1772880,
+   "end_ms": 1775200,
+   "text": "software. this is not the case anymore."
+  },
+  {
+   "start_ms": 1775200,
+   "end_ms": 1777120,
+   "text": "So, I don't know if by any chance anyone"
+  },
+  {
+   "start_ms": 1777120,
+   "end_ms": 1780640,
+   "text": "has heard of vibe coding."
+  },
+  {
+   "start_ms": 1780640,
+   "end_ms": 1782480,
+   "text": "Uh, this this is the tweet that kind of"
+  },
+  {
+   "start_ms": 1782480,
+   "end_ms": 1784240,
+   "text": "like introduced this, but I'm told that"
+  },
+  {
+   "start_ms": 1784240,
+   "end_ms": 1786720,
+   "text": "this is now like a major meme. Um, fun"
+  },
+  {
+   "start_ms": 1786720,
+   "end_ms": 1789600,
+   "text": "story about this is that I've been on"
+  },
+  {
+   "start_ms": 1789600,
+   "end_ms": 1791200,
+   "text": "Twitter for like 15 years or something"
+  },
+  {
+   "start_ms": 1791200,
+   "end_ms": 1793520,
+   "text": "like that at this point and I still have"
+  },
+  {
+   "start_ms": 1793520,
+   "end_ms": 1796320,
+   "text": "no clue which tweet will become viral"
+  },
+  {
+   "start_ms": 1796320,
+   "end_ms": 1798000,
+   "text": "and which tweet like fizzles and no one"
+  },
+  {
+   "start_ms": 1798000,
+   "end_ms": 1800799,
+   "text": "cares. And I thought that this tweet was"
+  },
+  {
+   "start_ms": 1800799,
+   "end_ms": 1801840,
+   "text": "going to be the latter. I don't know. It"
+  },
+  {
+   "start_ms": 1801840,
+   "end_ms": 1803360,
+   "text": "was just like a shower of thoughts. But"
+  },
+  {
+   "start_ms": 1803360,
+   "end_ms": 1805279,
+   "text": "this became like a total meme and I"
+  },
+  {
+   "start_ms": 1805279,
+   "end_ms": 1806720,
+   "text": "really just can't tell. But I guess like"
+  },
+  {
+   "start_ms": 1806720,
+   "end_ms": 1808480,
+   "text": "it struck a chord and it gave a name to"
+  },
+  {
+   "start_ms": 1808480,
+   "end_ms": 1810559,
+   "text": "something that everyone was feeling but"
+  },
+  {
+   "start_ms": 1810559,
+   "end_ms": 1813279,
+   "text": "couldn't quite say in words. So now"
+  },
+  {
+   "start_ms": 1813279,
+   "end_ms": 1817279,
+   "text": "there's a Wikipedia page and everything."
+  },
+  {
+   "start_ms": 1817279,
+   "end_ms": 1818640,
+   "text": "This is like"
+  },
+  {
+   "start_ms": 1818640,
+   "end_ms": 1825919,
+   "text": "[Applause]"
+  },
+  {
+   "start_ms": 1825919,
+   "end_ms": 1827600,
+   "text": "yeah this is like a major contribution"
+  },
+  {
+   "start_ms": 1827600,
+   "end_ms": 1830720,
+   "text": "now or something like that. So,"
+  },
+  {
+   "start_ms": 1830720,
+   "end_ms": 1832960,
+   "text": "um, so Tom Wolf from HuggingFace shared"
+  },
+  {
+   "start_ms": 1832960,
+   "end_ms": 1834960,
+   "text": "this beautiful video that I really love."
+  },
+  {
+   "start_ms": 1834960,
+   "end_ms": 1837760,
+   "text": "Um,"
+  },
+  {
+   "start_ms": 1837760,
+   "end_ms": 1841720,
+   "text": "these are kids vibe coding."
+  },
+  {
+   "start_ms": 1842640,
+   "end_ms": 1844399,
+   "text": "And I find that this is such a wholesome"
+  },
+  {
+   "start_ms": 1844399,
+   "end_ms": 1846720,
+   "text": "video. Like, I love this video. Like,"
+  },
+  {
+   "start_ms": 1846720,
+   "end_ms": 1848080,
+   "text": "how can you look at this video and feel"
+  },
+  {
+   "start_ms": 1848080,
+   "end_ms": 1849840,
+   "text": "bad about the future? The future is"
+  },
+  {
+   "start_ms": 1849840,
+   "end_ms": 1852559,
+   "text": "great."
+  },
+  {
+   "start_ms": 1852559,
+   "end_ms": 1853919,
+   "text": "I think this will end up being like a"
+  },
+  {
+   "start_ms": 1853919,
+   "end_ms": 1856640,
+   "text": "gateway drug to software development."
+  },
+  {
+   "start_ms": 1856640,
+   "end_ms": 1859200,
+   "text": "Um, I'm not a doomer about the future of"
+  },
+  {
+   "start_ms": 1859200,
+   "end_ms": 1862240,
+   "text": "the generation and I think yeah, I love"
+  },
+  {
+   "start_ms": 1862240,
+   "end_ms": 1864799,
+   "text": "this video. So, I tried by coding a"
+  },
+  {
+   "start_ms": 1864799,
+   "end_ms": 1867120,
+   "text": "little bit uh as well because it's so"
+  },
+  {
+   "start_ms": 1867120,
+   "end_ms": 1869360,
+   "text": "fun. Uh, so bike coding is so great when"
+  },
+  {
+   "start_ms": 1869360,
+   "end_ms": 1870799,
+   "text": "you want to build something super duper"
+  },
+  {
+   "start_ms": 1870799,
+   "end_ms": 1872399,
+   "text": "custom that doesn't appear to exist and"
+  },
+  {
+   "start_ms": 1872399,
+   "end_ms": 1873679,
+   "text": "you just want to wing it because it's a"
+  },
+  {
+   "start_ms": 1873679,
+   "end_ms": 1875520,
+   "text": "Saturday or something like that. So, I"
+  },
+  {
+   "start_ms": 1875520,
+   "end_ms": 1878720,
+   "text": "built this uh iOS app and I don't I"
+  },
+  {
+   "start_ms": 1878720,
+   "end_ms": 1880640,
+   "text": "can't actually program in Swift, but I"
+  },
+  {
+   "start_ms": 1880640,
+   "end_ms": 1881760,
+   "text": "was really shocked that I was able to"
+  },
+  {
+   "start_ms": 1881760,
+   "end_ms": 1883360,
+   "text": "build like a super basic app and I'm not"
+  },
+  {
+   "start_ms": 1883360,
+   "end_ms": 1884720,
+   "text": "going to explain it. It's really uh"
+  },
+  {
+   "start_ms": 1884720,
+   "end_ms": 1887360,
+   "text": "dumb, but uh I kind of like this was"
+  },
+  {
+   "start_ms": 1887360,
+   "end_ms": 1888720,
+   "text": "just like a day of work and this was"
+  },
+  {
+   "start_ms": 1888720,
+   "end_ms": 1890320,
+   "text": "running on my phone like later that day"
+  },
+  {
+   "start_ms": 1890320,
+   "end_ms": 1892320,
+   "text": "and I was like, \"Wow, this is amazing.\""
+  },
+  {
+   "start_ms": 1892320,
+   "end_ms": 1893919,
+   "text": "I didn't have to like read through Swift"
+  },
+  {
+   "start_ms": 1893919,
+   "end_ms": 1895919,
+   "text": "for like five days or something like"
+  },
+  {
+   "start_ms": 1895919,
+   "end_ms": 1898159,
+   "text": "that to like get started. I also"
+  },
+  {
+   "start_ms": 1898159,
+   "end_ms": 1900480,
+   "text": "vipcoded this app called Menu Genen. And"
+  },
+  {
+   "start_ms": 1900480,
+   "end_ms": 1901760,
+   "text": "this is live. You can try it in"
+  },
+  {
+   "start_ms": 1901760,
+   "end_ms": 1904080,
+   "text": "menu.app. And I basically had this"
+  },
+  {
+   "start_ms": 1904080,
+   "end_ms": 1905440,
+   "text": "problem where I show up at a restaurant,"
+  },
+  {
+   "start_ms": 1905440,
+   "end_ms": 1906640,
+   "text": "I read through the menu, and I have no"
+  },
+  {
+   "start_ms": 1906640,
+   "end_ms": 1908559,
+   "text": "idea what any of the things are. And I"
+  },
+  {
+   "start_ms": 1908559,
+   "end_ms": 1911600,
+   "text": "need pictures. So this doesn't exist. So"
+  },
+  {
+   "start_ms": 1911600,
+   "end_ms": 1912960,
+   "text": "I was like, \"Hey, I'm going to bite code"
+  },
+  {
+   "start_ms": 1912960,
+   "end_ms": 1915919,
+   "text": "it.\" So, um, this is what it looks like."
+  },
+  {
+   "start_ms": 1915919,
+   "end_ms": 1918240,
+   "text": "You go to menu.app,"
+  },
+  {
+   "start_ms": 1918240,
+   "end_ms": 1921440,
+   "text": "um, and, uh, you take a picture of a of"
+  },
+  {
+   "start_ms": 1921440,
+   "end_ms": 1923279,
+   "text": "a menu and then menu generates the"
+  },
+  {
+   "start_ms": 1923279,
+   "end_ms": 1926240,
+   "text": "images and everyone gets $5 in credits"
+  },
+  {
+   "start_ms": 1926240,
+   "end_ms": 1928000,
+   "text": "for free when you sign up. And"
+  },
+  {
+   "start_ms": 1928000,
+   "end_ms": 1930480,
+   "text": "therefore, this is a major cost center"
+  },
+  {
+   "start_ms": 1930480,
+   "end_ms": 1933760,
+   "text": "in my life. So, this is a negative"
+  },
+  {
+   "start_ms": 1933760,
+   "end_ms": 1936240,
+   "text": "negative uh, revenue app for me right"
+  },
+  {
+   "start_ms": 1936240,
+   "end_ms": 1937840,
+   "text": "now."
+  },
+  {
+   "start_ms": 1937840,
+   "end_ms": 1939200,
+   "text": "I've lost a huge amount of money on"
+  },
+  {
+   "start_ms": 1939200,
+   "end_ms": 1941279,
+   "text": "menu."
+  },
+  {
+   "start_ms": 1941279,
+   "end_ms": 1943360,
+   "text": "Okay. But the fascinating thing about"
+  },
+  {
+   "start_ms": 1943360,
+   "end_ms": 1948159,
+   "text": "menu genen for me is that the code of"
+  },
+  {
+   "start_ms": 1948159,
+   "end_ms": 1950240,
+   "text": "the v the vite coding part the code was"
+  },
+  {
+   "start_ms": 1950240,
+   "end_ms": 1952720,
+   "text": "actually the easy part of v of v coding"
+  },
+  {
+   "start_ms": 1952720,
+   "end_ms": 1955120,
+   "text": "menu and most of it actually was when I"
+  },
+  {
+   "start_ms": 1955120,
+   "end_ms": 1956480,
+   "text": "tried to make it real so that you can"
+  },
+  {
+   "start_ms": 1956480,
+   "end_ms": 1957600,
+   "text": "actually have authentication and"
+  },
+  {
+   "start_ms": 1957600,
+   "end_ms": 1959600,
+   "text": "payments and the domain name and averal"
+  },
+  {
+   "start_ms": 1959600,
+   "end_ms": 1961919,
+   "text": "deployment. This was really hard and all"
+  },
+  {
+   "start_ms": 1961919,
+   "end_ms": 1964159,
+   "text": "of this was not code. All of this devops"
+  },
+  {
+   "start_ms": 1964159,
+   "end_ms": 1967120,
+   "text": "stuff was in me in the browser clicking"
+  },
+  {
+   "start_ms": 1967120,
+   "end_ms": 1969840,
+   "text": "stuff and this was extreme slo and took"
+  },
+  {
+   "start_ms": 1969840,
+   "end_ms": 1971519,
+   "text": "another week. So it was really"
+  },
+  {
+   "start_ms": 1971519,
+   "end_ms": 1974640,
+   "text": "fascinating that I had the menu genen um"
+  },
+  {
+   "start_ms": 1974640,
+   "end_ms": 1977279,
+   "text": "basically demo working on my laptop in a"
+  },
+  {
+   "start_ms": 1977279,
+   "end_ms": 1979279,
+   "text": "few hours and then it took me a week"
+  },
+  {
+   "start_ms": 1979279,
+   "end_ms": 1981200,
+   "text": "because I was trying to make it real and"
+  },
+  {
+   "start_ms": 1981200,
+   "end_ms": 1982880,
+   "text": "the reason for this is this was just"
+  },
+  {
+   "start_ms": 1982880,
+   "end_ms": 1985600,
+   "text": "really annoying. Um, so for example, if"
+  },
+  {
+   "start_ms": 1985600,
+   "end_ms": 1987279,
+   "text": "you try to add Google login to your web"
+  },
+  {
+   "start_ms": 1987279,
+   "end_ms": 1989200,
+   "text": "page, I know this is very small, but"
+  },
+  {
+   "start_ms": 1989200,
+   "end_ms": 1991679,
+   "text": "just a huge amount of instructions of"
+  },
+  {
+   "start_ms": 1991679,
+   "end_ms": 1993600,
+   "text": "this clerk library telling me how to"
+  },
+  {
+   "start_ms": 1993600,
+   "end_ms": 1995200,
+   "text": "integrate this. And this is crazy. Like"
+  },
+  {
+   "start_ms": 1995200,
+   "end_ms": 1997519,
+   "text": "it's telling me go to this URL, click on"
+  },
+  {
+   "start_ms": 1997519,
+   "end_ms": 1999760,
+   "text": "this dropdown, choose this, go to this,"
+  },
+  {
+   "start_ms": 1999760,
+   "end_ms": 2001200,
+   "text": "and click on that. And it's like telling"
+  },
+  {
+   "start_ms": 2001200,
+   "end_ms": 2002640,
+   "text": "me what to do. Like a computer is"
+  },
+  {
+   "start_ms": 2002640,
+   "end_ms": 2004880,
+   "text": "telling me the actions I should be"
+  },
+  {
+   "start_ms": 2004880,
+   "end_ms": 2006640,
+   "text": "taking. Like you do it. Why am I doing"
+  },
+  {
+   "start_ms": 2006640,
+   "end_ms": 2008640,
+   "text": "this?"
+  },
+  {
+   "start_ms": 2008640,
+   "end_ms": 2011760,
+   "text": "What the hell?"
+  },
+  {
+   "start_ms": 2011760,
+   "end_ms": 2013840,
+   "text": "I had to follow all these instructions."
+  },
+  {
+   "start_ms": 2013840,
+   "end_ms": 2016159,
+   "text": "This was crazy. So I think the last part"
+  },
+  {
+   "start_ms": 2016159,
+   "end_ms": 2019519,
+   "text": "of my talk therefore focuses on can we"
+  },
+  {
+   "start_ms": 2019519,
+   "end_ms": 2021679,
+   "text": "just build for agents? I don't want to"
+  },
+  {
+   "start_ms": 2021679,
+   "end_ms": 2024240,
+   "text": "do this work. Can agents do this? Thank"
+  },
+  {
+   "start_ms": 2024240,
+   "end_ms": 2026320,
+   "text": "you."
+  },
+  {
+   "start_ms": 2026320,
+   "end_ms": 2028640,
+   "text": "Okay. So roughly speaking, I think"
+  },
+  {
+   "start_ms": 2028640,
+   "end_ms": 2030880,
+   "text": "there's a new category of consumer and"
+  },
+  {
+   "start_ms": 2030880,
+   "end_ms": 2033120,
+   "text": "manipulator of digital information. It"
+  },
+  {
+   "start_ms": 2033120,
+   "end_ms": 2035440,
+   "text": "used to be just humans through GUIs or"
+  },
+  {
+   "start_ms": 2035440,
+   "end_ms": 2037519,
+   "text": "computers through APIs. And now we have"
+  },
+  {
+   "start_ms": 2037519,
+   "end_ms": 2040240,
+   "text": "a completely new thing and agents are"
+  },
+  {
+   "start_ms": 2040240,
+   "end_ms": 2042799,
+   "text": "they're computers but they are humanlike"
+  },
+  {
+   "start_ms": 2042799,
+   "end_ms": 2044320,
+   "text": "kind of right they're people spirits"
+  },
+  {
+   "start_ms": 2044320,
+   "end_ms": 2045600,
+   "text": "there's people spirits on the internet"
+  },
+  {
+   "start_ms": 2045600,
+   "end_ms": 2046720,
+   "text": "and they need to interact with our"
+  },
+  {
+   "start_ms": 2046720,
+   "end_ms": 2048320,
+   "text": "software infrastructure like can we"
+  },
+  {
+   "start_ms": 2048320,
+   "end_ms": 2050639,
+   "text": "build for them it's a new thing so as an"
+  },
+  {
+   "start_ms": 2050639,
+   "end_ms": 2052960,
+   "text": "example you can have robots.txt on your"
+  },
+  {
+   "start_ms": 2052960,
+   "end_ms": 2055119,
+   "text": "domain and you can instruct uh or like"
+  },
+  {
+   "start_ms": 2055119,
+   "end_ms": 2058320,
+   "text": "advise I suppose um uh web crawlers on"
+  },
+  {
+   "start_ms": 2058320,
+   "end_ms": 2059839,
+   "text": "how to behave on your website in the"
+  },
+  {
+   "start_ms": 2059839,
+   "end_ms": 2061520,
+   "text": "same way you can have maybe lm.txt txt"
+  },
+  {
+   "start_ms": 2061520,
+   "end_ms": 2063359,
+   "text": "file which is just a simple markdown"
+  },
+  {
+   "start_ms": 2063359,
+   "end_ms": 2065679,
+   "text": "that's telling LLMs what this domain is"
+  },
+  {
+   "start_ms": 2065679,
+   "end_ms": 2068079,
+   "text": "about and this is very readable to a to"
+  },
+  {
+   "start_ms": 2068079,
+   "end_ms": 2070560,
+   "text": "an LLM. If it had to instead get the"
+  },
+  {
+   "start_ms": 2070560,
+   "end_ms": 2072480,
+   "text": "HTML of your web page and try to parse"
+  },
+  {
+   "start_ms": 2072480,
+   "end_ms": 2073839,
+   "text": "it, this is very errorprone and"
+  },
+  {
+   "start_ms": 2073839,
+   "end_ms": 2075679,
+   "text": "difficult and will screw it up and it's"
+  },
+  {
+   "start_ms": 2075679,
+   "end_ms": 2076800,
+   "text": "not going to work. So we can just"
+  },
+  {
+   "start_ms": 2076800,
+   "end_ms": 2078399,
+   "text": "directly speak to the LLM. It's worth"
+  },
+  {
+   "start_ms": 2078399,
+   "end_ms": 2081280,
+   "text": "it. Um a huge amount of documentation is"
+  },
+  {
+   "start_ms": 2081280,
+   "end_ms": 2082720,
+   "text": "currently written for people. So you"
+  },
+  {
+   "start_ms": 2082720,
+   "end_ms": 2085599,
+   "text": "will see things like lists and bold and"
+  },
+  {
+   "start_ms": 2085599,
+   "end_ms": 2087760,
+   "text": "pictures and this is not directly"
+  },
+  {
+   "start_ms": 2087760,
+   "end_ms": 2091200,
+   "text": "accessible by an LLM. So I see some of"
+  },
+  {
+   "start_ms": 2091200,
+   "end_ms": 2092800,
+   "text": "the services now are transitioning a lot"
+  },
+  {
+   "start_ms": 2092800,
+   "end_ms": 2094879,
+   "text": "of the their docs to be specifically for"
+  },
+  {
+   "start_ms": 2094879,
+   "end_ms": 2097040,
+   "text": "LLMs. So Versell and Stripe as an"
+  },
+  {
+   "start_ms": 2097040,
+   "end_ms": 2099440,
+   "text": "example are early movers here but there"
+  },
+  {
+   "start_ms": 2099440,
+   "end_ms": 2101920,
+   "text": "are a few more that I've seen already"
+  },
+  {
+   "start_ms": 2101920,
+   "end_ms": 2104160,
+   "text": "and they offer their documentation in"
+  },
+  {
+   "start_ms": 2104160,
+   "end_ms": 2106720,
+   "text": "markdown. Markdown is super easy for LMS"
+  },
+  {
+   "start_ms": 2106720,
+   "end_ms": 2110079,
+   "text": "to understand. This is great. Um maybe"
+  },
+  {
+   "start_ms": 2110079,
+   "end_ms": 2112320,
+   "text": "one simple example from from uh my"
+  },
+  {
+   "start_ms": 2112320,
+   "end_ms": 2114079,
+   "text": "experience as well. Maybe some of you"
+  },
+  {
+   "start_ms": 2114079,
+   "end_ms": 2115599,
+   "text": "know three blue one brown. He makes"
+  },
+  {
+   "start_ms": 2115599,
+   "end_ms": 2119360,
+   "text": "beautiful animation videos on YouTube."
+  },
+  {
+   "start_ms": 2119360,
+   "end_ms": 2122639,
+   "text": "[Applause]"
+  },
+  {
+   "start_ms": 2123200,
+   "end_ms": 2125040,
+   "text": "Yeah, I love this library. So that he"
+  },
+  {
+   "start_ms": 2125040,
+   "end_ms": 2127440,
+   "text": "wrote uh Manon and I wanted to make my"
+  },
+  {
+   "start_ms": 2127440,
+   "end_ms": 2130079,
+   "text": "own and uh there's extensive"
+  },
+  {
+   "start_ms": 2130079,
+   "end_ms": 2132640,
+   "text": "documentations on how to use manon and"
+  },
+  {
+   "start_ms": 2132640,
+   "end_ms": 2134000,
+   "text": "so I didn't want to actually read"
+  },
+  {
+   "start_ms": 2134000,
+   "end_ms": 2135359,
+   "text": "through it. So I copy pasted the whole"
+  },
+  {
+   "start_ms": 2135359,
+   "end_ms": 2137440,
+   "text": "thing to an LLM and I described what I"
+  },
+  {
+   "start_ms": 2137440,
+   "end_ms": 2139200,
+   "text": "wanted and it just worked out of the box"
+  },
+  {
+   "start_ms": 2139200,
+   "end_ms": 2141440,
+   "text": "like LLM just bcoded me an animation"
+  },
+  {
+   "start_ms": 2141440,
+   "end_ms": 2143280,
+   "text": "exactly what I wanted and I was like wow"
+  },
+  {
+   "start_ms": 2143280,
+   "end_ms": 2145839,
+   "text": "this is amazing. So if we can make docs"
+  },
+  {
+   "start_ms": 2145839,
+   "end_ms": 2148160,
+   "text": "legible to LLMs, it's going to unlock a"
+  },
+  {
+   "start_ms": 2148160,
+   "end_ms": 2151200,
+   "text": "huge amount of um kind of use and um I"
+  },
+  {
+   "start_ms": 2151200,
+   "end_ms": 2152400,
+   "text": "think this is wonderful and should"
+  },
+  {
+   "start_ms": 2152400,
+   "end_ms": 2155119,
+   "text": "should happen more. The other thing I"
+  },
+  {
+   "start_ms": 2155119,
+   "end_ms": 2156240,
+   "text": "wanted to point out is that you do"
+  },
+  {
+   "start_ms": 2156240,
+   "end_ms": 2157680,
+   "text": "unfortunately have to it's not just"
+  },
+  {
+   "start_ms": 2157680,
+   "end_ms": 2158960,
+   "text": "about taking your docs and making them"
+  },
+  {
+   "start_ms": 2158960,
+   "end_ms": 2160640,
+   "text": "appear in markdown. That's the easy"
+  },
+  {
+   "start_ms": 2160640,
+   "end_ms": 2161920,
+   "text": "part. We actually have to change the"
+  },
+  {
+   "start_ms": 2161920,
+   "end_ms": 2164720,
+   "text": "docs because anytime your docs say click"
+  },
+  {
+   "start_ms": 2164720,
+   "end_ms": 2166800,
+   "text": "this is bad. An LLM will not be able to"
+  },
+  {
+   "start_ms": 2166800,
+   "end_ms": 2169920,
+   "text": "natively take this action right now. So,"
+  },
+  {
+   "start_ms": 2169920,
+   "end_ms": 2171520,
+   "text": "Verscell, for example, is replacing"
+  },
+  {
+   "start_ms": 2171520,
+   "end_ms": 2173520,
+   "text": "every occurrence of click with an"
+  },
+  {
+   "start_ms": 2173520,
+   "end_ms": 2175359,
+   "text": "equivalent curl command that your LM"
+  },
+  {
+   "start_ms": 2175359,
+   "end_ms": 2178240,
+   "text": "agent could take on your behalf. Um, and"
+  },
+  {
+   "start_ms": 2178240,
+   "end_ms": 2179760,
+   "text": "so I think this is very interesting. And"
+  },
+  {
+   "start_ms": 2179760,
+   "end_ms": 2181359,
+   "text": "then, of course, there's a model context"
+  },
+  {
+   "start_ms": 2181359,
+   "end_ms": 2183040,
+   "text": "protocol from Enthropic. And this is"
+  },
+  {
+   "start_ms": 2183040,
+   "end_ms": 2184880,
+   "text": "also another way, it's a protocol of"
+  },
+  {
+   "start_ms": 2184880,
+   "end_ms": 2186720,
+   "text": "speaking directly to agents as this new"
+  },
+  {
+   "start_ms": 2186720,
+   "end_ms": 2188160,
+   "text": "consumer and manipulator of digital"
+  },
+  {
+   "start_ms": 2188160,
+   "end_ms": 2189680,
+   "text": "information. So, I'm very bullish on"
+  },
+  {
+   "start_ms": 2189680,
+   "end_ms": 2191520,
+   "text": "these ideas. The other thing I really"
+  },
+  {
+   "start_ms": 2191520,
+   "end_ms": 2193520,
+   "text": "like is a number of little tools here"
+  },
+  {
+   "start_ms": 2193520,
+   "end_ms": 2196640,
+   "text": "and there that are helping ingest data"
+  },
+  {
+   "start_ms": 2196640,
+   "end_ms": 2198720,
+   "text": "that in like very LLM friendly formats."
+  },
+  {
+   "start_ms": 2198720,
+   "end_ms": 2200160,
+   "text": "So for example, when I go to a GitHub"
+  },
+  {
+   "start_ms": 2200160,
+   "end_ms": 2202720,
+   "text": "repo like my nanoGPT repo, I can't feed"
+  },
+  {
+   "start_ms": 2202720,
+   "end_ms": 2204320,
+   "text": "this to an LLM and ask questions about"
+  },
+  {
+   "start_ms": 2204320,
+   "end_ms": 2206720,
+   "text": "it uh because it's you know this is a"
+  },
+  {
+   "start_ms": 2206720,
+   "end_ms": 2208880,
+   "text": "human interface on GitHub. So when you"
+  },
+  {
+   "start_ms": 2208880,
+   "end_ms": 2210480,
+   "text": "just change the URL from GitHub to get"
+  },
+  {
+   "start_ms": 2210480,
+   "end_ms": 2212320,
+   "text": "ingest then uh this will actually"
+  },
+  {
+   "start_ms": 2212320,
+   "end_ms": 2214160,
+   "text": "concatenate all the files into a single"
+  },
+  {
+   "start_ms": 2214160,
+   "end_ms": 2215920,
+   "text": "giant text and it will create a"
+  },
+  {
+   "start_ms": 2215920,
+   "end_ms": 2217520,
+   "text": "directory structure etc. And this is"
+  },
+  {
+   "start_ms": 2217520,
+   "end_ms": 2219040,
+   "text": "ready to be copy pasted into your"
+  },
+  {
+   "start_ms": 2219040,
+   "end_ms": 2221520,
+   "text": "favorite LLM and you can do stuff. Maybe"
+  },
+  {
+   "start_ms": 2221520,
+   "end_ms": 2223440,
+   "text": "even more dramatic example of this is"
+  },
+  {
+   "start_ms": 2223440,
+   "end_ms": 2225440,
+   "text": "deep wiki where it's not just the raw"
+  },
+  {
+   "start_ms": 2225440,
+   "end_ms": 2228640,
+   "text": "content of these files. uh this is from"
+  },
+  {
+   "start_ms": 2228640,
+   "end_ms": 2230960,
+   "text": "Devon but also like they have Devon"
+  },
+  {
+   "start_ms": 2230960,
+   "end_ms": 2232880,
+   "text": "basically do analysis of the GitHub repo"
+  },
+  {
+   "start_ms": 2232880,
+   "end_ms": 2234640,
+   "text": "and Devon basically builds up a whole"
+  },
+  {
+   "start_ms": 2234640,
+   "end_ms": 2238000,
+   "text": "docs uh pages just for your repo and you"
+  },
+  {
+   "start_ms": 2238000,
+   "end_ms": 2239839,
+   "text": "can imagine that this is even more"
+  },
+  {
+   "start_ms": 2239839,
+   "end_ms": 2242079,
+   "text": "helpful to copy paste into your LLM. So"
+  },
+  {
+   "start_ms": 2242079,
+   "end_ms": 2243440,
+   "text": "I love all the little tools that"
+  },
+  {
+   "start_ms": 2243440,
+   "end_ms": 2244960,
+   "text": "basically where you just change the URL"
+  },
+  {
+   "start_ms": 2244960,
+   "end_ms": 2246560,
+   "text": "and it makes something accessible to an"
+  },
+  {
+   "start_ms": 2246560,
+   "end_ms": 2249520,
+   "text": "LLM. So this is all well and great and u"
+  },
+  {
+   "start_ms": 2249520,
+   "end_ms": 2250720,
+   "text": "I think there should be a lot more of"
+  },
+  {
+   "start_ms": 2250720,
+   "end_ms": 2252720,
+   "text": "it. One more note I wanted to make is"
+  },
+  {
+   "start_ms": 2252720,
+   "end_ms": 2255280,
+   "text": "that it is absolutely possible that in"
+  },
+  {
+   "start_ms": 2255280,
+   "end_ms": 2258000,
+   "text": "the future LLMs will be able to this is"
+  },
+  {
+   "start_ms": 2258000,
+   "end_ms": 2259599,
+   "text": "not even future this is today they'll be"
+  },
+  {
+   "start_ms": 2259599,
+   "end_ms": 2260800,
+   "text": "able to go around and they'll be able to"
+  },
+  {
+   "start_ms": 2260800,
+   "end_ms": 2262640,
+   "text": "click stuff and so on but I still think"
+  },
+  {
+   "start_ms": 2262640,
+   "end_ms": 2266079,
+   "text": "it's very worth u basically meeting LLM"
+  },
+  {
+   "start_ms": 2266079,
+   "end_ms": 2268560,
+   "text": "halfway LLM's halfway and making it"
+  },
+  {
+   "start_ms": 2268560,
+   "end_ms": 2269920,
+   "text": "easier for them to access all this"
+  },
+  {
+   "start_ms": 2269920,
+   "end_ms": 2271680,
+   "text": "information uh because this is still"
+  },
+  {
+   "start_ms": 2271680,
+   "end_ms": 2274400,
+   "text": "fairly expensive I would say to use and"
+  },
+  {
+   "start_ms": 2274400,
+   "end_ms": 2276640,
+   "text": "uh a lot more difficult and so I do"
+  },
+  {
+   "start_ms": 2276640,
+   "end_ms": 2278240,
+   "text": "think that lots of software there will"
+  },
+  {
+   "start_ms": 2278240,
+   "end_ms": 2280640,
+   "text": "be a long tail where it won't like adapt"
+  },
+  {
+   "start_ms": 2280640,
+   "end_ms": 2282160,
+   "text": "apps because these are not like live"
+  },
+  {
+   "start_ms": 2282160,
+   "end_ms": 2284480,
+   "text": "player sort of repositories or digital"
+  },
+  {
+   "start_ms": 2284480,
+   "end_ms": 2286240,
+   "text": "infrastructure and we will need these"
+  },
+  {
+   "start_ms": 2286240,
+   "end_ms": 2288400,
+   "text": "tools. Uh but I think for everyone else"
+  },
+  {
+   "start_ms": 2288400,
+   "end_ms": 2289680,
+   "text": "I think it's very worth kind of like"
+  },
+  {
+   "start_ms": 2289680,
+   "end_ms": 2291760,
+   "text": "meeting in some middle point. So I'm"
+  },
+  {
+   "start_ms": 2291760,
+   "end_ms": 2294640,
+   "text": "bullish on both if that makes sense."
+  },
+  {
+   "start_ms": 2294640,
+   "end_ms": 2297119,
+   "text": "So in summary, what an amazing time to"
+  },
+  {
+   "start_ms": 2297119,
+   "end_ms": 2298640,
+   "text": "get into the industry. We need to"
+  },
+  {
+   "start_ms": 2298640,
+   "end_ms": 2300720,
+   "text": "rewrite a ton of code. A ton of code"
+  },
+  {
+   "start_ms": 2300720,
+   "end_ms": 2303040,
+   "text": "will be written by professionals and by"
+  },
+  {
+   "start_ms": 2303040,
+   "end_ms": 2305599,
+   "text": "coders. These LLMs are kind of like"
+  },
+  {
+   "start_ms": 2305599,
+   "end_ms": 2307520,
+   "text": "utilities, kind of like fabs, but"
+  },
+  {
+   "start_ms": 2307520,
+   "end_ms": 2308800,
+   "text": "they're kind of especially like"
+  },
+  {
+   "start_ms": 2308800,
+   "end_ms": 2310960,
+   "text": "operating systems. But it's so early."
+  },
+  {
+   "start_ms": 2310960,
+   "end_ms": 2314320,
+   "text": "It's like 1960s of operating systems and"
+  },
+  {
+   "start_ms": 2314320,
+   "end_ms": 2316079,
+   "text": "uh and I think a lot of the analogies"
+  },
+  {
+   "start_ms": 2316079,
+   "end_ms": 2318960,
+   "text": "cross over. Um and these LMS are kind of"
+  },
+  {
+   "start_ms": 2318960,
+   "end_ms": 2321599,
+   "text": "like these fallible uh you know people"
+  },
+  {
+   "start_ms": 2321599,
+   "end_ms": 2323359,
+   "text": "spirits that we have to learn to work"
+  },
+  {
+   "start_ms": 2323359,
+   "end_ms": 2325599,
+   "text": "with. And in order to do that properly,"
+  },
+  {
+   "start_ms": 2325599,
+   "end_ms": 2327680,
+   "text": "we need to adjust our infrastructure"
+  },
+  {
+   "start_ms": 2327680,
+   "end_ms": 2328960,
+   "text": "towards it. So when you're building"
+  },
+  {
+   "start_ms": 2328960,
+   "end_ms": 2330640,
+   "text": "these LLM apps, I describe some of the"
+  },
+  {
+   "start_ms": 2330640,
+   "end_ms": 2332800,
+   "text": "ways of working effectively with these"
+  },
+  {
+   "start_ms": 2332800,
+   "end_ms": 2334720,
+   "text": "LLMs and some of the tools that make"
+  },
+  {
+   "start_ms": 2334720,
+   "end_ms": 2337040,
+   "text": "that uh kind of possible and how you can"
+  },
+  {
+   "start_ms": 2337040,
+   "end_ms": 2339040,
+   "text": "spin this loop very very quickly and"
+  },
+  {
+   "start_ms": 2339040,
+   "end_ms": 2340800,
+   "text": "basically create partial tunneling"
+  },
+  {
+   "start_ms": 2340800,
+   "end_ms": 2343520,
+   "text": "products and then um yeah, a lot of code"
+  },
+  {
+   "start_ms": 2343520,
+   "end_ms": 2344880,
+   "text": "has to also be written for the agents"
+  },
+  {
+   "start_ms": 2344880,
+   "end_ms": 2347200,
+   "text": "more directly. But in any case, going"
+  },
+  {
+   "start_ms": 2347200,
+   "end_ms": 2349520,
+   "text": "back to the Iron Man suit analogy, I"
+  },
+  {
+   "start_ms": 2349520,
+   "end_ms": 2350880,
+   "text": "think what we'll see over the next"
+  },
+  {
+   "start_ms": 2350880,
+   "end_ms": 2352720,
+   "text": "decade roughly is we're going to take"
+  },
+  {
+   "start_ms": 2352720,
+   "end_ms": 2355920,
+   "text": "the slider from left to right. And I'm"
+  },
+  {
+   "start_ms": 2355920,
+   "end_ms": 2357599,
+   "text": "very interesting. It's going to be very"
+  },
+  {
+   "start_ms": 2357599,
+   "end_ms": 2359359,
+   "text": "interesting to see what that looks like."
+  },
+  {
+   "start_ms": 2359359,
+   "end_ms": 2361520,
+   "text": "And I can't wait to build it with all of"
+  },
+  {
+   "start_ms": 2361520,
+   "end_ms": 2365640,
+   "text": "you. Thank you."
+  }
+ ]
+}

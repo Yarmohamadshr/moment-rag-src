@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.qdrant/
+data/cache/
+.DS_Store
