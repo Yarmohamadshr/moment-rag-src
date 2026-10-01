@@ -8,7 +8,8 @@ Steps:
      (the video doesn't cover it; measured: off-topic ≈ 0.10, real questions ≈ 0.48+).
   2. Number the passages [1..k] with their time ranges, ask the LLM to answer ONLY from them.
   3. Check citations: any [n] outside 1..k is removed and reported (the course code has no
-     such check), then each valid [n] becomes a YouTube link that jumps to that second.
+     such check), then each valid [n] becomes a YouTube link that jumps to that second:
+     the passage's pinpoint (`cite_ms`) if it has one, else its start.
 """
 from __future__ import annotations
 
@@ -92,7 +93,8 @@ def answer(question: str, hits: list[dict]) -> dict:
             return ""
         cited.add(n)
         h = hits[n - 1]
-        return f"[{mmss(h['start_ms'])}]({yt_link(h['video_id'], h['start_ms'])})"
+        ms = h.get("cite_ms", h["start_ms"])   # moments carry a pinpoint; chunks link to their start
+        return f"[{mmss(ms)}]({yt_link(h['video_id'], ms)})"
 
     linked = re.sub(r"\[(\d+)\]", link, text)
     return {**base, "answer": linked, "raw_answer": text, "refused": None,

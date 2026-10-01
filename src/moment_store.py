@@ -120,7 +120,10 @@ class MomentStore:
                 "cite_ms": m["units"][best]["start_ms"],          # the pinpoint
                 "score": round(max(dense_cos, q_cos), 4),         # relevance gate (cosine)
                 "rrf": round(rrf[i], 5),
-                "branch_ranks": {b: ranks[b].index(i) + 1 for b in BRANCHES},
+                # None = this branch didn't return the moment at all (e.g. BM25 when no word
+                # of the question appears anywhere): 0 RRF points from it, not a crash.
+                "branch_ranks": {b: ranks[b].index(i) + 1 if i in ranks[b] else None
+                                 for b in BRANCHES},
             })
         return out
 
