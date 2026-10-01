@@ -86,8 +86,7 @@ def answer(question: str, hits: list[dict]) -> dict:
     # Citation check: keep [n] only if passage n exists; link it to that passage's start.
     cited, invalid = set(), []
 
-    def link(m: re.Match) -> str:
-        n = int(m.group(1))
+    def link(n: int) -> str:
         if not 1 <= n <= len(hits):
             invalid.append(n)
             return ""
@@ -96,7 +95,13 @@ def answer(question: str, hits: list[dict]) -> dict:
         ms = h.get("cite_ms", h["start_ms"])   # moments carry a pinpoint; chunks link to their start
         return f"[{mmss(ms)}]({yt_link(h['video_id'], ms)})"
 
-    linked = re.sub(r"\[(\d+)\]", link, text)
+    def group(m: re.Match) -> str:
+        # "[3][4]" → "(13:56, 13:18)": adjacent links joined with ", " so they don't render
+        # glued together as one strange time like "13:5613:18" (found in the demo).
+        links = [x for x in (link(int(n)) for n in re.findall(r"\d+", m.group(0))) if x]
+        return f" ({', '.join(links)})" if links else ""
+
+    linked = re.sub(r"\s*\[\d+\](?:\s*\[\d+\])*", group, text).replace(" .", ".").replace(" ,", ",")
     return {**base, "answer": linked, "raw_answer": text, "refused": None,
             "cited": sorted(cited), "invalid_citations": invalid,
             "latency_ms": round((time.perf_counter() - t0) * 1000)}

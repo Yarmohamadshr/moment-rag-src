@@ -40,7 +40,8 @@ def show_answer(name: str, r: dict, is_moment: bool) -> None:
         st.warning(f"{r['answer']}  \n_refused by: {r['refused'].replace('_', ' ')}_")
     else:
         st.markdown(r["answer"])
-    tokens = sum(len(ENC.encode(h["text"])) for h in r["sources"])
+    # Refused by the score gate = nothing was sent to the LLM.
+    tokens = 0 if r["refused"] == "low_score" else sum(len(ENC.encode(h["text"])) for h in r["sources"])
     c1, c2, c3 = st.columns(3)
     c1.metric("Latency", f"{r['total_ms'] / 1000:.1f} s")
     c2.metric("Cost", f"${r['cost_usd']:.5f}")
