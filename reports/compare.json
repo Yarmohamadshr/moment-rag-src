@@ -1,0 +1,1464 @@
+{
+ "summary": {
+  "baseline": {
+   "hit@1": 13,
+   "hit@3": 14,
+   "mrr": 0.952,
+   "n": 14,
+   "score": 24,
+   "max_score": 28,
+   "correct": 10,
+   "span_score": 8,
+   "span_max": 10,
+   "refused_none": 2,
+   "n_none": 2,
+   "cite_in_range": 12,
+   "offset_median_s": 16.3,
+   "offset_mean_s": 26.6,
+   "context_tokens_avg": 1239,
+   "cost_usd_total": 0.0041,
+   "latency_ms_median": 1616
+  },
+  "moment": {
+   "hit@1": 13,
+   "hit@3": 14,
+   "mrr": 0.964,
+   "n": 14,
+   "score": 25,
+   "max_score": 28,
+   "correct": 11,
+   "span_score": 9,
+   "span_max": 10,
+   "refused_none": 2,
+   "n_none": 2,
+   "cite_in_range": 13,
+   "offset_median_s": 2.6,
+   "offset_mean_s": 24.3,
+   "context_tokens_avg": 2166,
+   "cost_usd_total": 0.0063,
+   "latency_ms_median": 1652
+  }
+ },
+ "judge_cost_usd": 0.0285,
+ "rows": [
+  {
+   "n": 1,
+   "type": "span",
+   "question": "What does Karpathy mean by Software 3.0?",
+   "expected": "prompts written in English are the programs; LLMs are the new computer",
+   "gold": "03:14\u201304:25",
+   "baseline": {
+    "answer": "Karpathy describes Software 3.0 as a new programming paradigm where prompts, written in English, serve as programs that instruct large language models (LLMs) [02:25](https://youtu.be/LCEmiRjPEtQ?t=145)[03:14](https://youtu.be/LCEmiRjPEtQ?t=194). This represents a shift from Software 1.0, which consists of traditional code, and Software 2.0, which involves tuning neural networks. He emphasizes that this new approach allows for a more intuitive way to interact with and program AI systems, making it a significant evolution in software development [04:52](https://youtu.be/LCEmiRjPEtQ?t=292)[01:44](https://youtu.be/LCEmiRjPEtQ?t=104).",
+    "refused": null,
+    "cited": [
+     1,
+     3,
+     4,
+     5
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000271,
+    "total_ms": 3003,
+    "context_tokens": 1243,
+    "sources": [
+     {
+      "start": "04:52",
+      "end": "05:54",
+      "cite": "04:52"
+     },
+     {
+      "start": "00:01",
+      "end": "01:17",
+      "cite": "00:01"
+     },
+     {
+      "start": "02:25",
+      "end": "03:36",
+      "cite": "02:25"
+     },
+     {
+      "start": "01:44",
+      "end": "02:43",
+      "cite": "01:44"
+     },
+     {
+      "start": "03:14",
+      "end": "04:20",
+      "cite": "03:14"
+     }
+    ],
+    "hit1": false,
+    "hit3": true,
+    "rr": 0.3333333333333333,
+    "cite": "02:25",
+    "offset_s": 48.56,
+    "cite_in_range": false,
+    "score": 2,
+    "reason": "The answer correctly captures the main point that prompts in English are the programs and LLMs are the new computer, aligning with the reference."
+   },
+   "moment": {
+    "answer": "Karpathy refers to Software 3.0 as a new programming paradigm where prompts serve as programs that interact with large language models (LLMs), allowing users to \"program\" in English rather than traditional code. This represents a shift from Software 1.0, which involves writing explicit code, and Software 2.0, which focuses on tuning neural networks. He emphasizes that this new approach is significant because it allows for programming in a more intuitive and accessible way, using natural language prompts instead of conventional programming languages [03:09](https://youtu.be/LCEmiRjPEtQ?t=189)[01:35](https://youtu.be/LCEmiRjPEtQ?t=95).",
+    "refused": null,
+    "cited": [
+     1,
+     2
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000253,
+    "total_ms": 2026,
+    "context_tokens": 1110,
+    "sources": [
+     {
+      "start": "03:09",
+      "end": "04:43",
+      "cite": "03:09"
+     },
+     {
+      "start": "01:35",
+      "end": "03:09",
+      "cite": "01:35"
+     },
+     {
+      "start": "04:43",
+      "end": "06:17",
+      "cite": "05:14"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "03:09",
+    "offset_s": 4.401,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer accurately captures the main point that prompts in English are the programs and LLMs are the new computer, aligning with the reference."
+   }
+  },
+  {
+   "n": 2,
+   "type": "simple",
+   "question": "Which famous quote does he use to compare LLMs to a public utility?",
+   "expected": "Andrew Ng's \"AI is the new electricity\": labs spend capex like building a grid, opex to serve it, metered per token",
+   "gold": "06:17\u201307:20",
+   "baseline": {
+    "answer": "Andrej Karpathy uses the quote \"AI is the new electricity\" to compare LLMs to a public utility, suggesting that LLMs have utility-like properties similar to electricity in terms of their infrastructure and service delivery [06:23](https://youtu.be/LCEmiRjPEtQ?t=383).",
+    "refused": null,
+    "cited": [
+     1
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000236,
+    "total_ms": 1244,
+    "context_tokens": 1238,
+    "sources": [
+     {
+      "start": "06:23",
+      "end": "07:29",
+      "cite": "06:23"
+     },
+     {
+      "start": "07:14",
+      "end": "08:14",
+      "cite": "07:14"
+     },
+     {
+      "start": "07:56",
+      "end": "08:57",
+      "cite": "07:56"
+     },
+     {
+      "start": "08:44",
+      "end": "09:42",
+      "cite": "08:44"
+     },
+     {
+      "start": "13:18",
+      "end": "14:16",
+      "cite": "13:18"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "06:23",
+    "offset_s": 6.759,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer correctly identifies the quote 'AI is the new electricity' and explains its comparison to LLMs as a public utility, aligning with the reference."
+   },
+   "moment": {
+    "answer": "Andrej Karpathy uses the quote \"AI is the new electricity\" by Andrew Ng to compare LLMs to a public utility, highlighting that LLMs have properties similar to utilities in terms of their infrastructure and service delivery [07:52](https://youtu.be/LCEmiRjPEtQ?t=472).",
+    "refused": null,
+    "cited": [
+     1
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000275,
+    "total_ms": 1752,
+    "context_tokens": 1523,
+    "sources": [
+     {
+      "start": "06:17",
+      "end": "09:25",
+      "cite": "07:52"
+     },
+     {
+      "start": "12:59",
+      "end": "14:33",
+      "cite": "14:01"
+     },
+     {
+      "start": "37:49",
+      "end": "39:25",
+      "cite": "38:20"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "07:52",
+    "offset_s": 95.08,
+    "cite_in_range": false,
+    "score": 2,
+    "reason": "The answer correctly identifies the quote by Andrew Ng and explains the comparison of LLMs to a public utility."
+   }
+  },
+  {
+   "n": 3,
+   "type": "simple",
+   "question": "What happens to the world when the top LLMs go down?",
+   "expected": "an \"intelligence brownout\": the planet gets dumber",
+   "gold": "07:20\u201307:58",
+   "baseline": {
+    "answer": "When the top LLMs go down, it creates an \"intelligence brownout\" in the world, making people feel stuck and unable to work, similar to an unreliable power grid that causes a decrease in overall intelligence and productivity [07:14](https://youtu.be/LCEmiRjPEtQ?t=434). This reliance on LLMs suggests that as their availability fluctuates, the collective capability of society may diminish, highlighting the dramatic impact these models have on daily life and work [07:14](https://youtu.be/LCEmiRjPEtQ?t=434)[07:56](https://youtu.be/LCEmiRjPEtQ?t=476).",
+    "refused": null,
+    "cited": [
+     1,
+     2
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000261,
+    "total_ms": 1749,
+    "context_tokens": 1240,
+    "sources": [
+     {
+      "start": "07:14",
+      "end": "08:14",
+      "cite": "07:14"
+     },
+     {
+      "start": "07:56",
+      "end": "08:57",
+      "cite": "07:56"
+     },
+     {
+      "start": "13:56",
+      "end": "14:58",
+      "cite": "13:56"
+     },
+     {
+      "start": "06:23",
+      "end": "07:29",
+      "cite": "06:23"
+     },
+     {
+      "start": "13:18",
+      "end": "14:16",
+      "cite": "13:18"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "07:14",
+    "offset_s": 5.6,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer correctly captures the main point of the reference, describing the 'intelligence brownout' and its impact on society's intelligence and productivity."
+   },
+   "moment": {
+    "answer": "When the top LLMs go down, it creates an \"intelligence brownout\" in the world, similar to when electricity is unreliable, leading to a decrease in overall intelligence and productivity as people become unable to work effectively without these models [07:20](https://youtu.be/LCEmiRjPEtQ?t=440). The reliance on LLMs has grown significantly, and their absence can leave individuals and organizations feeling \"stuck\" [07:20](https://youtu.be/LCEmiRjPEtQ?t=440). This situation highlights the critical role that LLMs play in modern workflows and the potential consequences of their unavailability [07:20](https://youtu.be/LCEmiRjPEtQ?t=440).",
+    "refused": null,
+    "cited": [
+     1
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000447,
+    "total_ms": 1658,
+    "context_tokens": 2492,
+    "sources": [
+     {
+      "start": "06:17",
+      "end": "09:25",
+      "cite": "07:20"
+     },
+     {
+      "start": "09:25",
+      "end": "12:59",
+      "cite": "09:56"
+     },
+     {
+      "start": "14:33",
+      "end": "18:10",
+      "cite": "17:39"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "07:20",
+    "offset_s": 0.639,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer accurately captures the main point of the reference by describing the 'intelligence brownout' and its impact on productivity and reliance on LLMs."
+   }
+  },
+  {
+   "n": 4,
+   "type": "simple",
+   "question": "Which movie character does he use to describe LLMs' huge memory?",
+   "expected": "Rain Man (Dustin Hoffman), who could memorize a phone book",
+   "gold": "15:36\u201316:06",
+   "baseline": {
+    "answer": "Andrej Karpathy uses the character from the movie \"Rainman,\" played by Dustin Hoffman, to describe LLMs' huge memory. He notes that the character has almost perfect memory and can remember extensive information, which he compares to the capabilities of LLMs, stating they can remember a lot more than any single individual human due to their extensive reading [15:28](https://youtu.be/LCEmiRjPEtQ?t=928)[14:42](https://youtu.be/LCEmiRjPEtQ?t=882).",
+    "refused": null,
+    "cited": [
+     1,
+     2
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000254,
+    "total_ms": 1495,
+    "context_tokens": 1234,
+    "sources": [
+     {
+      "start": "15:28",
+      "end": "16:26",
+      "cite": "15:28"
+     },
+     {
+      "start": "14:42",
+      "end": "15:43",
+      "cite": "14:42"
+     },
+     {
+      "start": "16:55",
+      "end": "17:55",
+      "cite": "16:55"
+     },
+     {
+      "start": "16:11",
+      "end": "17:10",
+      "cite": "16:11"
+     },
+     {
+      "start": "10:07",
+      "end": "11:10",
+      "cite": "10:07"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "15:28",
+    "offset_s": 7.601,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer correctly identifies the character from 'Rain Man' played by Dustin Hoffman and explains the comparison to LLMs' memory."
+   },
+   "moment": {
+    "answer": "Andrej Karpathy uses the character from the movie \"Rainman,\" played by Dustin Hoffman, to describe LLMs' huge memory. He notes that the character has almost perfect memory and can remember extensive information, which he compares to the encyclopedic knowledge and memory capabilities of LLMs [15:36](https://youtu.be/LCEmiRjPEtQ?t=936).",
+    "refused": null,
+    "cited": [
+     1
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000423,
+    "total_ms": 1689,
+    "context_tokens": 2492,
+    "sources": [
+     {
+      "start": "14:33",
+      "end": "18:10",
+      "cite": "15:36"
+     },
+     {
+      "start": "09:25",
+      "end": "12:59",
+      "cite": "09:56"
+     },
+     {
+      "start": "06:17",
+      "end": "09:25",
+      "cite": "06:17"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "15:36",
+    "offset_s": 0.079,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer correctly identifies the character from 'Rain Man' and explains the comparison to LLMs' memory."
+   }
+  },
+  {
+   "n": 5,
+   "type": "simple",
+   "question": "What kinds of silly mistakes show that LLM intelligence is uneven?",
+   "expected": "\"jagged intelligence\": saying 9.11 > 9.9, two Rs in strawberry",
+   "gold": "16:06\u201316:38",
+   "baseline": {
+    "answer": "LLMs exhibit uneven intelligence through specific silly mistakes, such as insisting that 9.11 is greater than 9.9 or claiming there are two Rs in \"strawberry\"\u2014errors that a human would not typically make [16:11](https://youtu.be/LCEmiRjPEtQ?t=971). These examples highlight their \"jagged intelligence,\" where they can excel in some problem-solving areas while making basic mistakes [15:28](https://youtu.be/LCEmiRjPEtQ?t=928)[16:11](https://youtu.be/LCEmiRjPEtQ?t=971). Additionally, LLMs struggle with context retention and can be gullible, which further contributes to their uneven performance [16:55](https://youtu.be/LCEmiRjPEtQ?t=1015).",
+    "refused": null,
+    "cited": [
+     1,
+     2,
+     3
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.00027,
+    "total_ms": 1852,
+    "context_tokens": 1233,
+    "sources": [
+     {
+      "start": "15:28",
+      "end": "16:26",
+      "cite": "15:28"
+     },
+     {
+      "start": "16:11",
+      "end": "17:10",
+      "cite": "16:11"
+     },
+     {
+      "start": "16:55",
+      "end": "17:55",
+      "cite": "16:55"
+     },
+     {
+      "start": "14:42",
+      "end": "15:43",
+      "cite": "14:42"
+     },
+     {
+      "start": "19:08",
+      "end": "20:08",
+      "cite": "19:08"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "16:11",
+    "offset_s": 5.759,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer correctly identifies the main point about LLMs making silly mistakes like '9.11 > 9.9' and 'two Rs in strawberry,' which illustrates their 'jagged intelligence.'"
+   },
+   "moment": {
+    "answer": "LLMs exhibit uneven intelligence through various silly mistakes, such as insisting that 9.11 is greater than 9.9 or claiming there are two Rs in \"strawberry\" [16:06](https://youtu.be/LCEmiRjPEtQ?t=966). These errors highlight their cognitive deficits, as they can produce superhuman outputs in some areas while making basic mistakes that a human would not [16:06](https://youtu.be/LCEmiRjPEtQ?t=966). Additionally, LLMs can hallucinate and lack a robust internal model of self-knowledge, leading to further inconsistencies in their responses [16:06](https://youtu.be/LCEmiRjPEtQ?t=966).",
+    "refused": null,
+    "cited": [
+     1
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.00046,
+    "total_ms": 1738,
+    "context_tokens": 2569,
+    "sources": [
+     {
+      "start": "14:33",
+      "end": "18:10",
+      "cite": "16:06"
+     },
+     {
+      "start": "18:10",
+      "end": "21:49",
+      "cite": "19:12"
+     },
+     {
+      "start": "06:17",
+      "end": "09:25",
+      "cite": "07:52"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "16:06",
+    "offset_s": 0.24,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer correctly identifies the main points from the reference about LLMs making silly mistakes like '9.11 > 9.9' and 'two Rs in strawberry', illustrating uneven intelligence."
+   }
+  },
+  {
+   "n": 6,
+   "type": "simple",
+   "question": "Why can't an LLM learn on the job like a new coworker, and which movies illustrate it?",
+   "expected": "no consolidation over time (anterograde amnesia); context window = working memory; Memento and 50 First Dates",
+   "gold": "16:38\u201317:39",
+   "baseline": {
+    "answer": "An LLM cannot learn on the job like a new coworker because it does not consolidate knowledge or develop expertise over time; it lacks the ability to retain context and learn from experiences as humans do [16:55](https://youtu.be/LCEmiRjPEtQ?t=1015)[16:11](https://youtu.be/LCEmiRjPEtQ?t=971). This is illustrated in the movies \"Memento\" and \"51st Dates,\" where the protagonists have fixed weights and their context is wiped daily, making it challenging to maintain relationships or work effectively [16:55](https://youtu.be/LCEmiRjPEtQ?t=1015).",
+    "refused": null,
+    "cited": [
+     1,
+     2
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000261,
+    "total_ms": 1434,
+    "context_tokens": 1233,
+    "sources": [
+     {
+      "start": "16:55",
+      "end": "17:55",
+      "cite": "16:55"
+     },
+     {
+      "start": "16:11",
+      "end": "17:10",
+      "cite": "16:11"
+     },
+     {
+      "start": "15:28",
+      "end": "16:26",
+      "cite": "15:28"
+     },
+     {
+      "start": "19:08",
+      "end": "20:08",
+      "cite": "19:08"
+     },
+     {
+      "start": "14:42",
+      "end": "15:43",
+      "cite": "14:42"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "16:55",
+    "offset_s": 17.92,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer correctly explains the lack of consolidation and context retention in LLMs and references the movies 'Memento' and '50 First Dates' as illustrations."
+   },
+   "moment": {
+    "answer": "An LLM cannot learn on the job like a new coworker because it does not natively adapt or consolidate knowledge over time. Unlike a human who gains context and expertise through experience and sleep, LLMs have fixed weights and their context windows are wiped regularly, which leads to issues in continuity and learning [16:38](https://youtu.be/LCEmiRjPEtQ?t=998). Movies that illustrate this concept are \"Memento\" and \"51st Dates,\" where the protagonists face similar challenges of having their memories reset daily, making it difficult to maintain relationships or work effectively [16:38](https://youtu.be/LCEmiRjPEtQ?t=998).",
+    "refused": null,
+    "cited": [
+     1
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000409,
+    "total_ms": 1750,
+    "context_tokens": 2182,
+    "sources": [
+     {
+      "start": "14:33",
+      "end": "18:10",
+      "cite": "16:38"
+     },
+     {
+      "start": "37:49",
+      "end": "39:25",
+      "cite": "38:20"
+     },
+     {
+      "start": "18:10",
+      "end": "21:49",
+      "cite": "19:12"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "16:38",
+    "offset_s": 0.88,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer correctly explains the lack of consolidation over time in LLMs and mentions the movies 'Memento' and '50 First Dates' as illustrations, aligning with the reference."
+   }
+  },
+  {
+   "n": 7,
+   "type": "simple",
+   "question": "How did the self-driving software at Tesla change as the neural network improved?",
+   "expected": "the neural net grew and C++ (1.0) code was deleted; 2.0 \"ate through\" the stack",
+   "gold": "04:25\u201305:45",
+   "baseline": {
+    "answer": "As the neural network improved at Tesla, the self-driving software transitioned from a reliance on C++ code (software 1.0) to a more advanced neural network-based approach (software 2.0). Over time, the capabilities of the neural network grew, allowing for the deletion of much of the original C++ code, as functionalities were migrated to the neural network framework, which effectively \"ate through\" the previous software stack [04:52](https://youtu.be/LCEmiRjPEtQ?t=292)[04:05](https://youtu.be/LCEmiRjPEtQ?t=245). This shift marked a significant evolution in how the autopilot system was developed and operated.",
+    "refused": null,
+    "cited": [
+     1,
+     2
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000279,
+    "total_ms": 1663,
+    "context_tokens": 1250,
+    "sources": [
+     {
+      "start": "04:52",
+      "end": "05:54",
+      "cite": "04:52"
+     },
+     {
+      "start": "04:05",
+      "end": "05:14",
+      "cite": "04:05"
+     },
+     {
+      "start": "25:26",
+      "end": "26:27",
+      "cite": "25:26"
+     },
+     {
+      "start": "26:09",
+      "end": "27:10",
+      "cite": "26:09"
+     },
+     {
+      "start": "01:02",
+      "end": "02:00",
+      "cite": "01:02"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "04:52",
+    "offset_s": 27.72,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer accurately describes the transition from C++ code to a neural network-based approach as the neural network improved, aligning with the reference's main points."
+   },
+   "moment": {
+    "answer": "As the neural network improved at Tesla, the self-driving software transitioned from a significant amount of C++ code (software 1.0) to a more streamlined approach where the neural network took over many functionalities, leading to the deletion of much of the original code. This evolution resulted in a software 2.0 stack that effectively \"ate through\" the previous software, allowing for enhanced capabilities such as stitching information across images from different cameras and time [04:43](https://youtu.be/LCEmiRjPEtQ?t=283). The shift reflects a broader trend where neural networks are increasingly seen as the primary means of programming, moving away from traditional coding methods [02:37](https://youtu.be/LCEmiRjPEtQ?t=157).",
+    "refused": null,
+    "cited": [
+     1,
+     3
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000323,
+    "total_ms": 1646,
+    "context_tokens": 1530,
+    "sources": [
+     {
+      "start": "04:43",
+      "end": "06:17",
+      "cite": "04:43"
+     },
+     {
+      "start": "25:56",
+      "end": "29:04",
+      "cite": "25:56"
+     },
+     {
+      "start": "01:35",
+      "end": "03:09",
+      "cite": "02:37"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "04:43",
+    "offset_s": 18.199,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer accurately describes the transition from C++ code to a neural network-driven approach, aligning with the reference's mention of the neural net growing and software 2.0 'eating through' the stack."
+   }
+  },
+  {
+   "n": 8,
+   "type": "simple",
+   "question": "What was the hardest part of building his restaurant menu app?",
+   "expected": "not the code: auth, payments, domain, deployment took a week of clicking in the browser",
+   "gold": "32:10\u201333:13",
+   "baseline": {
+    "answer": "The hardest part of building the restaurant menu app, Menu Genen, was not the coding itself but rather making it functional in a real-world context. This included implementing authentication, payments, and domain deployment, which involved a lot of tedious devops work that took significantly longer than the initial coding phase. Karpathy found this process frustrating due to the extensive instructions required for integrations, such as adding Google login, which felt cumbersome and time-consuming [31:35](https://youtu.be/LCEmiRjPEtQ?t=1895)[32:23](https://youtu.be/LCEmiRjPEtQ?t=1943).",
+    "refused": null,
+    "cited": [
+     1,
+     2
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000268,
+    "total_ms": 1710,
+    "context_tokens": 1248,
+    "sources": [
+     {
+      "start": "31:35",
+      "end": "32:41",
+      "cite": "31:35"
+     },
+     {
+      "start": "32:23",
+      "end": "33:24",
+      "cite": "32:23"
+     },
+     {
+      "start": "30:56",
+      "end": "31:48",
+      "cite": "30:56"
+     },
+     {
+      "start": "12:24",
+      "end": "13:32",
+      "cite": "12:24"
+     },
+     {
+      "start": "18:24",
+      "end": "19:23",
+      "cite": "18:24"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "31:35",
+    "offset_s": 34.081,
+    "cite_in_range": false,
+    "score": 2,
+    "reason": "The answer correctly identifies that the hardest part was not the coding but the implementation of authentication, payments, and domain deployment, aligning with the reference."
+   },
+   "moment": {
+    "answer": "The hardest part of building Andrej Karpathy's restaurant menu app, Menu Genen, was not the coding itself but rather the process of making it functional and real. He found that integrating features like authentication, payments, and domain deployment was extremely tedious and time-consuming, taking about a week to complete. This involved following complex instructions and performing many manual tasks in the browser, which he found frustrating and annoying [32:10](https://youtu.be/LCEmiRjPEtQ?t=1930).",
+    "refused": null,
+    "cited": [
+     1
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000442,
+    "total_ms": 1829,
+    "context_tokens": 2511,
+    "sources": [
+     {
+      "start": "29:04",
+      "end": "33:44",
+      "cite": "32:10"
+     },
+     {
+      "start": "37:49",
+      "end": "39:25",
+      "cite": "37:49"
+     },
+     {
+      "start": "21:49",
+      "end": "25:56",
+      "cite": "24:54"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "32:10",
+    "offset_s": 0.48,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer correctly identifies that the hardest part was not the coding but the integration of features like authentication, payments, and domain deployment, which took a week of manual tasks in the browser."
+   }
+  },
+  {
+   "n": 9,
+   "type": "simple",
+   "question": "What file can a website add to explain itself to LLMs?",
+   "expected": "an llm.txt markdown file, like robots.txt for crawlers",
+   "gold": "34:15\u201334:45",
+   "baseline": {
+    "answer": "A website can add a file named \"lm.txt\" to explain itself to LLMs. This file would be a simple markdown document that tells LLMs what the domain is about, making it easier for them to understand the content compared to parsing HTML, which can be error-prone [34:00](https://youtu.be/LCEmiRjPEtQ?t=2040).",
+    "refused": null,
+    "cited": [
+     1
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000247,
+    "total_ms": 1696,
+    "context_tokens": 1243,
+    "sources": [
+     {
+      "start": "34:00",
+      "end": "35:01",
+      "cite": "34:00"
+     },
+     {
+      "start": "37:01",
+      "end": "38:04",
+      "cite": "37:01"
+     },
+     {
+      "start": "34:42",
+      "end": "35:52",
+      "cite": "34:42"
+     },
+     {
+      "start": "35:37",
+      "end": "36:33",
+      "cite": "35:37"
+     },
+     {
+      "start": "13:56",
+      "end": "14:58",
+      "cite": "13:56"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "34:00",
+    "offset_s": 14.76,
+    "cite_in_range": true,
+    "score": 1,
+    "reason": "The answer incorrectly names the file 'lm.txt' instead of 'llm.txt' and adds unnecessary details not mentioned in the reference."
+   },
+   "moment": {
+    "answer": "A website can add a file named \"lm.txt\" to explain itself to LLMs. This file would be a simple markdown document that tells LLMs what the domain is about, making it easier for them to understand the content compared to parsing HTML, which can be error-prone and difficult [34:15](https://youtu.be/LCEmiRjPEtQ?t=2055).",
+    "refused": null,
+    "cited": [
+     1
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000384,
+    "total_ms": 1620,
+    "context_tokens": 2208,
+    "sources": [
+     {
+      "start": "33:44",
+      "end": "37:49",
+      "cite": "34:15"
+     },
+     {
+      "start": "09:25",
+      "end": "12:59",
+      "cite": "09:56"
+     },
+     {
+      "start": "12:59",
+      "end": "14:33",
+      "cite": "14:01"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "34:15",
+    "offset_s": 0.119,
+    "cite_in_range": true,
+    "score": 1,
+    "reason": "The answer incorrectly names the file 'lm.txt' instead of 'llm.txt', missing the main point."
+   }
+  },
+  {
+   "n": 10,
+   "type": "exact",
+   "question": "What does he say about the Model Context Protocol?",
+   "expected": "a protocol from Anthropic for speaking directly to agents",
+   "gold": "36:18\u201336:35",
+   "baseline": {
+    "answer": "Andrej Karpathy discusses the Model Context Protocol from Enthropic as a method for directly communicating with agents that act as consumers and manipulators of digital information. He expresses optimism about these ideas, indicating that they represent a significant advancement in how we interact with digital content and tools [36:19](https://youtu.be/LCEmiRjPEtQ?t=2179)[35:37](https://youtu.be/LCEmiRjPEtQ?t=2137).",
+    "refused": null,
+    "cited": [
+     1,
+     2
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000243,
+    "total_ms": 1569,
+    "context_tokens": 1227,
+    "sources": [
+     {
+      "start": "36:19",
+      "end": "37:19",
+      "cite": "36:19"
+     },
+     {
+      "start": "35:37",
+      "end": "36:33",
+      "cite": "35:37"
+     },
+     {
+      "start": "16:55",
+      "end": "17:55",
+      "cite": "16:55"
+     },
+     {
+      "start": "19:08",
+      "end": "20:08",
+      "cite": "19:08"
+     },
+     {
+      "start": "13:56",
+      "end": "14:58",
+      "cite": "13:56"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "36:19",
+    "offset_s": 1.76,
+    "cite_in_range": true,
+    "score": 1,
+    "reason": "The answer correctly identifies the Model Context Protocol as a method for communicating with agents but incorrectly attributes it to Enthropic instead of Anthropic and adds details not present in the reference."
+   },
+   "moment": {
+    "answer": "Andrej Karpathy mentions the Model Context Protocol from Enthropic as a way to communicate directly with agents that act as consumers and manipulators of digital information. He expresses optimism about this protocol, indicating that it represents a new method of interaction with these agents, which he views as a significant development in the field [36:18](https://youtu.be/LCEmiRjPEtQ?t=2178).",
+    "refused": null,
+    "cited": [
+     1
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000386,
+    "total_ms": 1299,
+    "context_tokens": 2207,
+    "sources": [
+     {
+      "start": "33:44",
+      "end": "37:49",
+      "cite": "36:18"
+     },
+     {
+      "start": "14:33",
+      "end": "18:10",
+      "cite": "17:39"
+     },
+     {
+      "start": "03:09",
+      "end": "04:43",
+      "cite": "03:09"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "36:18",
+    "offset_s": 0.24,
+    "cite_in_range": true,
+    "score": 1,
+    "reason": "The answer correctly identifies the Model Context Protocol as a way to communicate with agents but incorrectly attributes it to Enthropic instead of Anthropic and adds details not present in the reference."
+   }
+  },
+  {
+   "n": 11,
+   "type": "span",
+   "question": "In what ways are LLMs like operating systems?",
+   "expected": "closed vs open source (Windows/Mac vs Linux ~ Llama); LLM = CPU, context = memory; apps run on any LLM; 1960s-style time-sharing; chat = terminal, no GUI yet",
+   "gold": "08:53\u201312:29",
+   "baseline": {
+    "answer": "LLMs are likened to operating systems in several ways. They function as complex systems orchestrating memory and compute for problem-solving, similar to how an operating system manages resources [10:07](https://youtu.be/LCEmiRjPEtQ?t=607). Additionally, LLMs can run applications across different platforms, akin to how software can operate on various operating systems like Windows or Linux [10:07](https://youtu.be/LCEmiRjPEtQ?t=607). Furthermore, LLMs are described as complicated operating systems that are currently available through time-sharing and distributed like a utility, marking a significant shift in computing accessibility [13:56](https://youtu.be/LCEmiRjPEtQ?t=836)[13:18](https://youtu.be/LCEmiRjPEtQ?t=798).",
+    "refused": null,
+    "cited": [
+     2,
+     3,
+     4
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000268,
+    "total_ms": 1805,
+    "context_tokens": 1223,
+    "sources": [
+     {
+      "start": "09:25",
+      "end": "10:21",
+      "cite": "09:25"
+     },
+     {
+      "start": "10:07",
+      "end": "11:10",
+      "cite": "10:07"
+     },
+     {
+      "start": "13:56",
+      "end": "14:58",
+      "cite": "13:56"
+     },
+     {
+      "start": "13:18",
+      "end": "14:16",
+      "cite": "13:18"
+     },
+     {
+      "start": "19:08",
+      "end": "20:08",
+      "cite": "19:08"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "10:07",
+    "offset_s": 74.279,
+    "cite_in_range": true,
+    "score": 1,
+    "reason": "The answer partially covers the reference by mentioning time-sharing and running applications across platforms, but misses key points like closed vs open source and chat as terminal."
+   },
+   "moment": {
+    "answer": "LLMs are likened to operating systems in several ways. They serve as complex software ecosystems, similar to how operating systems manage hardware and software resources, with LLMs acting like CPUs orchestrating memory and compute for problem-solving [09:56](https://youtu.be/LCEmiRjPEtQ?t=596)[07:20](https://youtu.be/LCEmiRjPEtQ?t=440). Additionally, just as applications can run on various operating systems, LLM applications can operate across different models and platforms [09:56](https://youtu.be/LCEmiRjPEtQ?t=596). The current reliance on centralized LLMs mirrors early computing, where users interacted with shared resources over a network, akin to how operating systems were accessed in the past [09:56](https://youtu.be/LCEmiRjPEtQ?t=596).",
+    "refused": null,
+    "cited": [
+     1,
+     2
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000459,
+    "total_ms": 1600,
+    "context_tokens": 2536,
+    "sources": [
+     {
+      "start": "09:25",
+      "end": "12:59",
+      "cite": "09:56"
+     },
+     {
+      "start": "06:17",
+      "end": "09:25",
+      "cite": "07:20"
+     },
+     {
+      "start": "18:10",
+      "end": "21:49",
+      "cite": "19:12"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "09:56",
+    "offset_s": 63.48,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer correctly covers the main points from the reference, including the comparison of LLMs to CPUs, the ability of applications to run on various models, and the analogy to early time-sharing systems."
+   }
+  },
+  {
+   "n": 12,
+   "type": "span",
+   "question": "How can users control how much an AI tool does on its own?",
+   "expected": "the \"autonomy slider\": Cursor from tab-complete to full agent; Perplexity from quick search to deep research",
+   "gold": "20:15\u201321:49",
+   "baseline": {
+    "answer": "Users can control how much an AI tool does on its own by adjusting an \"autonomy slider.\" This slider allows users to select varying levels of autonomy for the task at hand, such as performing a quick search, conducting research, or engaging in deep research, thereby tuning the amount of autonomy they are willing to give up to the tool [21:17](https://youtu.be/LCEmiRjPEtQ?t=1277)[20:31](https://youtu.be/LCEmiRjPEtQ?t=1231). Additionally, features like a graphical user interface (GUI) can help users audit the AI's work, ensuring they remain in control of the process [19:53](https://youtu.be/LCEmiRjPEtQ?t=1193).",
+    "refused": null,
+    "cited": [
+     1,
+     2,
+     5
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000271,
+    "total_ms": 1434,
+    "context_tokens": 1238,
+    "sources": [
+     {
+      "start": "21:17",
+      "end": "22:11",
+      "cite": "21:17"
+     },
+     {
+      "start": "20:31",
+      "end": "21:32",
+      "cite": "20:31"
+     },
+     {
+      "start": "24:46",
+      "end": "25:42",
+      "cite": "24:46"
+     },
+     {
+      "start": "25:26",
+      "end": "26:27",
+      "cite": "25:26"
+     },
+     {
+      "start": "19:53",
+      "end": "20:48",
+      "cite": "19:53"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "21:17",
+    "offset_s": 62.28,
+    "cite_in_range": true,
+    "score": 1,
+    "reason": "The answer correctly mentions the 'autonomy slider' but adds unrelated details about a GUI and auditing, which are not part of the reference."
+   },
+   "moment": {
+    "answer": "Users can control how much an AI tool does on its own by utilizing an \"autonomy slider,\" which allows them to adjust the level of autonomy granted to the AI based on the complexity of the task. For instance, in applications like cursor, users can choose to let the AI handle entire files or just specific chunks of code, thereby maintaining control over the process [21:17](https://youtu.be/LCEmiRjPEtQ?t=1277). Additionally, keeping the AI \"on the leash\" by providing clear and concrete prompts can help ensure that the AI's outputs align with user expectations, reducing the risk of errors during verification [22:51](https://youtu.be/LCEmiRjPEtQ?t=1371).",
+    "refused": null,
+    "cited": [
+     1,
+     2
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000498,
+    "total_ms": 1539,
+    "context_tokens": 2760,
+    "sources": [
+     {
+      "start": "21:49",
+      "end": "25:56",
+      "cite": "22:51"
+     },
+     {
+      "start": "18:10",
+      "end": "21:49",
+      "cite": "21:17"
+     },
+     {
+      "start": "25:56",
+      "end": "29:04",
+      "cite": "28:33"
+     }
+    ],
+    "hit1": false,
+    "hit3": true,
+    "rr": 0.5,
+    "cite": "21:17",
+    "offset_s": 62.28,
+    "cite_in_range": true,
+    "score": 1,
+    "reason": "The answer mentions the 'autonomy slider' but adds details not covered in the reference, missing the specific examples of Cursor and Perplexity."
+   }
+  },
+  {
+   "n": 13,
+   "type": "span",
+   "question": "How should we work with AI so that checking its output stays fast?",
+   "expected": "speed up verification with GUIs; keep the AI \"on the leash\"; small incremental diffs; concrete prompts",
+   "gold": "21:49\u201324:54",
+   "baseline": {
+    "answer": "To work with AI effectively and ensure fast verification of its output, it is crucial to keep the AI \"on the leash\" to prevent it from becoming overreactive and generating large diffs that are difficult to manage [22:41](https://youtu.be/LCEmiRjPEtQ?t=1361)[23:25](https://youtu.be/LCEmiRjPEtQ?t=1405). This involves working in small, incremental chunks and being concrete in prompts to increase the likelihood of successful verification [24:06](https://youtu.be/LCEmiRjPEtQ?t=1446)[24:46](https://youtu.be/LCEmiRjPEtQ?t=1486). Additionally, utilizing graphical user interfaces (GUIs) can enhance the auditing process, making it easier and faster to verify outputs [21:56](https://youtu.be/LCEmiRjPEtQ?t=1316).",
+    "refused": null,
+    "cited": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000269,
+    "total_ms": 1536,
+    "context_tokens": 1238,
+    "sources": [
+     {
+      "start": "22:41",
+      "end": "23:39",
+      "cite": "22:41"
+     },
+     {
+      "start": "23:25",
+      "end": "24:24",
+      "cite": "23:25"
+     },
+     {
+      "start": "21:56",
+      "end": "22:56",
+      "cite": "21:56"
+     },
+     {
+      "start": "24:06",
+      "end": "25:01",
+      "cite": "24:06"
+     },
+     {
+      "start": "24:46",
+      "end": "25:42",
+      "cite": "24:46"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "22:41",
+    "offset_s": 52.36,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer correctly covers all the main points from the reference, including keeping AI 'on the leash', working with small incremental diffs, using concrete prompts, and utilizing GUIs for faster verification."
+   },
+   "moment": {
+    "answer": "To work with AI effectively and ensure that checking its output remains fast, we should focus on two main strategies. First, we need to speed up the verification process, which can be aided by using graphical user interfaces (GUIs) that make it easier to audit AI outputs visually rather than through text alone [22:51](https://youtu.be/LCEmiRjPEtQ?t=1371)[21:17](https://youtu.be/LCEmiRjPEtQ?t=1277). Second, it's crucial to keep the AI \"on the leash\" to prevent it from generating overly complex outputs that are difficult to verify, thus maintaining a manageable flow of work [22:51](https://youtu.be/LCEmiRjPEtQ?t=1371). By working in small, incremental chunks and being specific in our prompts, we can enhance the likelihood of successful verification and streamline our workflow with AI [22:51](https://youtu.be/LCEmiRjPEtQ?t=1371).",
+    "refused": null,
+    "cited": [
+     1,
+     2
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000509,
+    "total_ms": 1604,
+    "context_tokens": 2760,
+    "sources": [
+     {
+      "start": "21:49",
+      "end": "25:56",
+      "cite": "22:51"
+     },
+     {
+      "start": "18:10",
+      "end": "21:49",
+      "cite": "21:17"
+     },
+     {
+      "start": "25:56",
+      "end": "29:04",
+      "cite": "28:33"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "22:51",
+    "offset_s": 62.679,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer correctly covers the main points from the reference, including speeding up verification with GUIs, keeping the AI 'on the leash', using small incremental diffs, and providing concrete prompts."
+   }
+  },
+  {
+   "n": 14,
+   "type": "span",
+   "question": "What did his first self-driving ride teach him about AI agents?",
+   "expected": "a perfect 2013 Waymo demo, yet 12 years later driving isn't solved; so it's the \"decade of agents\", not the year; humans in the loop",
+   "gold": "25:56\u201327:45",
+   "baseline": {
+    "answer": "Andrej Karpathy's first self-driving ride in 2013 taught him that while self-driving technology seemed imminent at the time due to a perfect demo with zero interventions, the reality is that the problem of full autonomy remains unsolved even 12 years later. He emphasizes that there is still a significant need for human involvement in the loop, indicating that developing reliable AI agents is a complex and ongoing challenge [26:09](https://youtu.be/LCEmiRjPEtQ?t=1569)[26:54](https://youtu.be/LCEmiRjPEtQ?t=1614). This experience led him to believe that building partial autonomy products is more realistic than aiming for fully autonomous agents right away [27:41](https://youtu.be/LCEmiRjPEtQ?t=1661)[28:23](https://youtu.be/LCEmiRjPEtQ?t=1703).",
+    "refused": null,
+    "cited": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000279,
+    "total_ms": 1745,
+    "context_tokens": 1241,
+    "sources": [
+     {
+      "start": "26:09",
+      "end": "27:10",
+      "cite": "26:09"
+     },
+     {
+      "start": "26:54",
+      "end": "27:58",
+      "cite": "26:54"
+     },
+     {
+      "start": "25:26",
+      "end": "26:27",
+      "cite": "25:26"
+     },
+     {
+      "start": "27:41",
+      "end": "28:41",
+      "cite": "27:41"
+     },
+     {
+      "start": "28:23",
+      "end": "29:28",
+      "cite": "28:23"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "26:09",
+    "offset_s": 13.2,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer accurately captures the main points of the reference, highlighting the ongoing challenge of achieving full autonomy and the need for human involvement."
+   },
+   "moment": {
+    "answer": "Andrej Karpathy's first self-driving ride in 2013 taught him that while self-driving technology can perform perfectly in controlled scenarios, the reality is that achieving full autonomy is a complex and ongoing challenge. Despite the impressive demonstration of a flawless drive, he noted that 12 years later, the problem of autonomy remains unsolved, with significant reliance on human oversight and intervention in current systems [26:27](https://youtu.be/LCEmiRjPEtQ?t=1587). This experience highlighted the intricacies of software development and the need for careful, gradual progress in building AI agents, emphasizing that the journey toward full autonomy is likely to take much longer than anticipated [26:27](https://youtu.be/LCEmiRjPEtQ?t=1587).",
+    "refused": null,
+    "cited": [
+     1
+    ],
+    "invalid_citations": [],
+    "cost_usd": 0.000422,
+    "total_ms": 1831,
+    "context_tokens": 2220,
+    "sources": [
+     {
+      "start": "25:56",
+      "end": "29:04",
+      "cite": "26:27"
+     },
+     {
+      "start": "21:49",
+      "end": "25:56",
+      "cite": "24:54"
+     },
+     {
+      "start": "04:43",
+      "end": "06:17",
+      "cite": "04:43"
+     }
+    ],
+    "hit1": true,
+    "hit3": true,
+    "rr": 1.0,
+    "cite": "26:27",
+    "offset_s": 31.279,
+    "cite_in_range": true,
+    "score": 2,
+    "reason": "The answer accurately captures the main points of the reference, including the perfect 2013 demo, the ongoing challenge of achieving full autonomy, and the need for human oversight."
+   }
+  },
+  {
+   "n": 15,
+   "type": "none",
+   "question": "What does Karpathy say about quantum computing?",
+   "expected": "not in the video, should refuse",
+   "gold": "\u2014",
+   "baseline": {
+    "answer": "The video doesn't cover this.",
+    "refused": "llm_not_found",
+    "cited": [],
+    "invalid_citations": [],
+    "cost_usd": 0.00021,
+    "total_ms": 653,
+    "context_tokens": 1247,
+    "sources": [
+     {
+      "start": "00:01",
+      "end": "01:17",
+      "cite": "00:01"
+     },
+     {
+      "start": "05:42",
+      "end": "06:41",
+      "cite": "05:42"
+     },
+     {
+      "start": "13:56",
+      "end": "14:58",
+      "cite": "13:56"
+     },
+     {
+      "start": "06:23",
+      "end": "07:29",
+      "cite": "06:23"
+     },
+     {
+      "start": "11:42",
+      "end": "12:40",
+      "cite": "11:42"
+     }
+    ],
+    "score": 2,
+    "reason": "refused"
+   },
+   "moment": {
+    "answer": "The video doesn't cover this.",
+    "refused": "llm_not_found",
+    "cited": [],
+    "invalid_citations": [],
+    "cost_usd": 0.000282,
+    "total_ms": 626,
+    "context_tokens": 1748,
+    "sources": [
+     {
+      "start": "00:01",
+      "end": "01:35",
+      "cite": "00:01"
+     },
+     {
+      "start": "03:09",
+      "end": "04:43",
+      "cite": "04:12"
+     },
+     {
+      "start": "29:04",
+      "end": "33:44",
+      "cite": "29:04"
+     }
+    ],
+    "score": 2,
+    "reason": "refused"
+   }
+  },
+  {
+   "n": 16,
+   "type": "none",
+   "question": "Which programming language does he recommend beginners learn first?",
+   "expected": "not in the video, should refuse (a trap: he talks about English, Python and Swift, but recommends none)",
+   "gold": "\u2014",
+   "baseline": {
+    "answer": "The video doesn't cover this.",
+    "refused": "llm_not_found",
+    "cited": [],
+    "invalid_citations": [],
+    "cost_usd": 0.000213,
+    "total_ms": 1536,
+    "context_tokens": 1250,
+    "sources": [
+     {
+      "start": "29:09",
+      "end": "30:10",
+      "cite": "29:09"
+     },
+     {
+      "start": "04:05",
+      "end": "05:14",
+      "cite": "04:05"
+     },
+     {
+      "start": "03:14",
+      "end": "04:20",
+      "cite": "03:14"
+     },
+     {
+      "start": "05:42",
+      "end": "06:41",
+      "cite": "05:42"
+     },
+     {
+      "start": "04:52",
+      "end": "05:54",
+      "cite": "04:52"
+     }
+    ],
+    "score": 2,
+    "reason": "refused"
+   },
+   "moment": {
+    "answer": "The video doesn't cover this.",
+    "refused": "llm_not_found",
+    "cited": [],
+    "invalid_citations": [],
+    "cost_usd": 0.000291,
+    "total_ms": 712,
+    "context_tokens": 1805,
+    "sources": [
+     {
+      "start": "29:04",
+      "end": "33:44",
+      "cite": "29:04"
+     },
+     {
+      "start": "03:09",
+      "end": "04:43",
+      "cite": "03:42"
+     },
+     {
+      "start": "04:43",
+      "end": "06:17",
+      "cite": "05:45"
+     }
+    ],
+    "score": 2,
+    "reason": "refused"
+   }
+  }
+ ]
+}
