@@ -5,3 +5,4 @@ numpy>=1.26.0
 tiktoken>=0.7.0
 python-dotenv>=1.0.0
 youtube-transcript-api>=1.2.0
+streamlit>=1.40.0
