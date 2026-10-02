@@ -9,6 +9,8 @@ transcript and compared on a hand-made test set:
   searched with four signals fused by RRF, and every citation is **pinpointed** to the best
   30 seconds inside its moment.
 
+🎥 **5-minute walkthrough:** https://www.loom.com/share/1bdda485498b4979acf73fd5c49068d1 · 📊 **Slides:** [`docs/moment-rag-slides.pdf`](docs/moment-rag-slides.pdf)
+
 Corpus: Andrej Karpathy, [*Software Is Changing (Again)*](https://www.youtube.com/watch?v=LCEmiRjPEtQ)
 (YC AI Startup School), YouTube auto-generated captions only.
 
