@@ -18,6 +18,8 @@ Corpus: Andrej Karpathy, [*Software Is Changing (Again)*](https://www.youtube.co
 citation lands a median **2.6 s** from where the answer starts, versus **16.3 s** for the
 baseline, at 1.5× the answer cost.
 
+![Moment RAG retrieval evaluation: same retrieval coverage, with more precise citation landing](docs/moment-rag-linkedin.png)
+
 ---
 
 ## The problem
