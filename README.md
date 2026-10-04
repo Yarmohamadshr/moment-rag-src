@@ -174,3 +174,10 @@ reference implementation (hybrid dense + BM25 + question vectors fused with RRF,
 re-ranking, cited synthesis) were provided by the course on a different corpus. This repository,
 its baseline, the moment segmentation and pinpointing, the units judge, the test set and the
 evaluation are my own work, written with Claude Code as a coding assistant.
+
+
+## Usage and copyright
+
+Copyright © 2026 Sahar Yarmohammadtoosky. All rights reserved.
+
+This repository is publicly available for portfolio review and educational inspection. No permission is granted to copy, redistribute, publish, or use the source code commercially without written authorization.
